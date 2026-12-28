@@ -2,746 +2,1545 @@
 <html lang="es">
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Rextri — Automatización de procesos y desarrollo de software</title>
   <meta name="description"
-    content="Rextri automatiza los procesos de tu empresa con agentes, software e inteligencia artificial, y desarrolla apps y sistemas a medida.">
-  <meta name="robots" content="index, follow">
-  <meta name="author" content="Rextri">
-  <link rel="canonical" href="https://rextri.com/">
-
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://rextri.com/">
-  <meta property="og:site_name" content="Rextri">
-  <meta property="og:locale" content="es_PE">
-  <meta property="og:title" content="Automatización de Procesos y Software a Medida | Rextri">
-  <meta property="og:description" content="Rextri automatiza los procesos de tu empresa con agentes, software e inteligencia artificial, y desarrolla apps y sistemas a medida.">
-  <meta property="og:image" content="https://rextri.com/assets/img/rextri-negro.svg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Rextri — Automatización de procesos y desarrollo de software a medida">
-
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Automatización de Procesos y Software a Medida | Rextri">
-  <meta name="twitter:description" content="Rextri automatiza los procesos de tu empresa con agentes, software e inteligencia artificial, y desarrolla apps y sistemas a medida.">
-  <meta name="twitter:image" content="https://rextri.com/assets/img/rextri-negro.svg">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+    content="Rextri automatiza los procesos de tu empresa con agentes, software e inteligencia artificial, y desarrolla apps y sistemas a medida." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link
     href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&amp;family=Instrument+Serif:ital@1&amp;family=Onest:wght@400;500;600&amp;display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/main.css">
-  <link rel="stylesheet" href="assets/css/home.css">
-  <link rel="stylesheet" href="assets/css/testimonios.css">
-  <link rel="icon" href="favicon.ico" sizes="any">
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/pages/index-base.css" />
+  <link rel="stylesheet" href="assets/css/utilities.css" />
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="assets/css/pages/index-hero.css" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rextri.com/" />
+  <meta property="og:site_name" content="Rextri" />
+  <meta property="og:locale" content="es_PE" />
+  <meta property="og:title" content="Automatización de Procesos y Software a Medida | Rextri" />
+  <meta property="og:description"
+    content="Rextri automatiza los procesos de tu empresa con agentes, software e inteligencia artificial, y desarrolla apps y sistemas a medida." />
+  <meta property="og:image"
+    content="https://rextri.com/assets/img/cover-control-de-inventario-con-ia-red-service.jpg" />
+  <meta property="og:image:width" content="1800" />
+  <meta property="og:image:height" content="1350" />
+  <meta property="og:image:alt" content="El equipo de Rextri trabajando en su oficina" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Automatización de Procesos y Software a Medida | Rextri" />
+  <meta name="twitter:description"
+    content="Rextri automatiza los procesos de tu empresa con agentes, software e inteligencia artificial, y desarrolla apps y sistemas a medida." />
+  <meta name="twitter:image"
+    content="https://rextri.com/assets/img/cover-control-de-inventario-con-ia-red-service.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&amp;family=Instrument+Serif:ital@1&amp;family=Onest:wght@400;500;600&amp;display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/home.css" />
+  <link rel="stylesheet" href="assets/css/testimonios.css" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <!-- Google Analytics (GA4): PENDIENTE DE ACTIVAR.
+        1. Reemplazar G-XXXXXXXXXX por el ID de medición.
+        2. Dejar los dos <script> fuera del comentario.
+        3. Actualizar "Cookies y servicios externos" en politica-de-privacidad.html.
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    -->
 </head>
 
 <body>
-  <div class="rx" id="rx-root" style="width: 100%; background: #EEF1F7; position: relative">
-
+  <div class="rx" id="rx-root" style="width: 100%; background: #eef1f7; position: relative">
     <!-- ============ MENU OVERLAY ============ -->
     <div id="rx-menu" hidden>
-      <div class="dark" role="dialog" aria-modal="true" aria-label="Menú"
-        style="position: fixed; inset: 0; z-index: 50; background: #1B2645; color: #fff; display: flex; flex-direction: column; overflow-y: auto">
-        <div class="wrap"
-          style="display: flex; justify-content: space-between; align-items: center; padding-top: 28px; padding-bottom: 28px">
-          <img src="assets/img/logo/rextri-blanco.svg" alt="Rextri" style="height: 30px; width: auto; display: block">
-          <button data-menu aria-label="Cerrar menú"
-            style="width: 64px; height: 44px; border-radius: 999px; border: 1px solid #AFBFE3; background: transparent; color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center">
+      <div class="dark" role="dialog" aria-modal="true" aria-label="Menú" style="
+            position: fixed;
+            inset: 0;
+            z-index: 50;
+            background: #1b2645;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+          ">
+        <div class="wrap" style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              padding-top: 28px;
+              padding-bottom: 28px;
+            ">
+          <img src="assets/img/logo/rextri-blanco.svg" alt="Rextri" style="height: 30px; width: auto; display: block" />
+          <button data-menu aria-label="Cerrar menú" style="
+                width: 64px;
+                height: 44px;
+                border-radius: 999px;
+                border: 1px solid #afbfe3;
+                background: transparent;
+                color: #fff;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              ">
             <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"
               aria-hidden="true">
               <path d="M3 3l12 12M15 3L3 15" />
             </svg>
           </button>
         </div>
-        <div class="wrap"
-          style="flex: 1; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-end; padding-top: 40px; padding-bottom: 64px">
-          <nav aria-label="Principal" style="display: flex; flex-direction: column; gap: 8px; flex: 1 1 520px">
-            <a href="index.html" class="disp"
-              style="color: #fff; text-decoration: none; font-size: 72px; line-height: 1.05">Home</a>
-            <a href="casos-de-exito.html" class="disp"
-              style="color: #fff; text-decoration: none; font-size: 72px; line-height: 1.05">Casos de éxito</a>
-            <a href="como-trabajamos.html" class="disp"
-              style="color: #fff; text-decoration: none; font-size: 72px; line-height: 1.05">Cómo trabajamos</a>
-            <a href="blog.html" class="disp"
-              style="color: #fff; text-decoration: none; font-size: 72px; line-height: 1.05">Blog</a>
-            <a href="contacto.html" class="disp"
-              style="color: #6CCB1F; text-decoration: none; font-size: 72px; line-height: 1.05">Contacto</a>
+        <div class="wrap" style="
+              flex: 1;
+              display: flex;
+              flex-wrap: wrap;
+              gap: 56px;
+              align-items: flex-end;
+              padding-top: 40px;
+              padding-bottom: 64px;
+            ">
+          <nav aria-label="Principal" style="
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+                flex: 1 1 520px;
+              ">
+            <a href="index.html" class="disp" style="
+                  color: #fff;
+                  text-decoration: none;
+                  font-size: 72px;
+                  line-height: 1.05;
+                ">Home</a>
+            <a href="pages/nuestros-clientes.html" class="disp" style="
+                  color: #fff;
+                  text-decoration: none;
+                  font-size: 72px;
+                  line-height: 1.05;
+                ">Nuestros clientes</a>
+            <a href="pages/como-trabajamos.html" class="disp" style="
+                  color: #fff;
+                  text-decoration: none;
+                  font-size: 72px;
+                  line-height: 1.05;
+                ">Cómo trabajamos</a>
+            <a href="pages/casos-de-exito.html" class="disp" style="
+                  color: #fff;
+                  text-decoration: none;
+                  font-size: 72px;
+                  line-height: 1.05;
+                ">Casos de éxito</a>
+            <a href="pages/contacto.html" class="disp" style="
+                  color: #6ccb1f;
+                  text-decoration: none;
+                  font-size: 72px;
+                  line-height: 1.05;
+                ">Contacto</a>
           </nav>
-          <div
-            style="flex: 0 1 320px; display: flex; flex-direction: column; gap: 16px; color: #AFBFE3; font-size: 16px; line-height: 1.6">
-            <p><a href="mailto:info@rextri.com" style="color: inherit; text-decoration: none">info@rextri.com</a><br><a
+          <div class="rx-menu-info" style="
+                flex: 0 1 320px;
+                display: flex;
+                flex-direction: column;
+                gap: 16px;
+                color: #afbfe3;
+                font-size: 16px;
+                line-height: 1.6;
+              ">
+            <p>
+              <a href="mailto:info@rextri.com" style="color: inherit; text-decoration: none">info@rextri.com</a><br /><a
                 href="https://wa.me/51944314125" target="_blank" rel="noopener"
-                style="color: inherit; text-decoration: none">+51 944 314 125</a></p>
-            <p>LinkedIn<br>Instagram</p>
+                style="color: inherit; text-decoration: none">+51 944 314 125</a><br /><a
+                href="https://wa.me/51991691321" target="_blank" rel="noopener"
+                style="color: inherit; text-decoration: none">+51 991 691 321</a><br /><a
+                href="https://wa.me/51966199716" target="_blank" rel="noopener"
+                style="color: inherit; text-decoration: none">+51 966 199 716</a>
+            </p>
+            <p>
+              <a href="https://www.facebook.com/rextrilab" target="_blank" rel="noopener"
+                style="color: inherit; text-decoration: none">Facebook</a><br /><a
+                href="https://www.linkedin.com/company/rextri" target="_blank" rel="noopener"
+                style="color: inherit; text-decoration: none">LinkedIn</a><br /><a
+                href="https://www.youtube.com/@Rextri-f4g" target="_blank" rel="noopener"
+                style="color: inherit; text-decoration: none">YouTube</a>
+            </p>
           </div>
         </div>
       </div>
     </div>
 
     <!-- ============ HERO ============ -->
-    <header class="hero">
-      <div style="display: flex; flex-direction: column; padding: 48px 64px 72px 9vw; gap: 40px">
-        <a href="index.html" aria-label="Rextri, inicio" style="display: block; align-self: flex-start"><img
-            src="assets/img/logo/rextri-negro.svg" alt="Rextri" style="height: 28px; width: auto; display: block"></a>
-        <div class="hero-left"
-          style="flex: 1; display: flex; flex-direction: column; justify-content: flex-start; gap: 40px; max-width: 560px; padding-top: 72px">
-          <div style="display: flex; flex-direction: column; gap: 28px">
-            <h1 class="hero-title"
-              style="font-size: 54px; line-height: 1.12; font-weight: 400; letter-spacing: -0.02em">Ayudamos a las
-              empresas a trabajar de forma <span class="circled tw-wrap">inteligente<svg viewBox="0 0 300 100"
-                  preserveAspectRatio="none" aria-hidden="true">
-                  <path pathLength="1" d="M150 6C70 4 8 22 6 52c-2 30 66 44 146 42 80-2 142-18 142-46S232 6 140 8"
-                    fill="none" stroke="#1B2645" stroke-width="1.2" vector-effect="non-scaling-stroke" />
-                </svg></span></h1>
-            <ul
-              style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px; max-width: 500px">
-              <li
-                style="display: flex; gap: 14px; align-items: flex-start; font-size: 19px; line-height: 1.55; color: #3D4866">
-                <span aria-hidden="true"
-                  style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #4CB200; margin-top: 11px"></span><span><strong
-                    style="font-weight: 600; color: #1B2645">Entendemos primero</strong> cómo trabaja tu equipo, dónde
-                  se pierde el tiempo y qué conviene automatizar.</span></li>
-              <li
-                style="display: flex; gap: 14px; align-items: flex-start; font-size: 19px; line-height: 1.55; color: #3D4866">
-                <span aria-hidden="true"
-                  style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #4CB200; margin-top: 11px"></span><span><strong
-                    style="font-weight: 600; color: #1B2645">Construimos</strong> software, agentes e IA que automatizan
-                  tus procesos, o apps y sistemas a la medida de tu operación.</span></li>
-            </ul>
-          </div>
-          <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
-            <a href="contacto.html" class="btn btn-dark"><span class="ib-dot" aria-hidden="true"></span><span
-                class="ib-t">Conversemos</span><span class="ib-h" aria-hidden="true">Conversemos <svg width="16"
-                  height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
-                    stroke-linejoin="round" />
-                </svg></span></a>
-          </div>
-        </div>
-      </div>
-
-      <div
-        style="position: relative; min-height: 620px; overflow: hidden; background: #C9CDD6; border-bottom-left-radius: 56px">
-        <img src="assets/img/oficina/oficina-hero.jpg" alt="El equipo de Rextri trabajando en su oficina"
-          style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% center; display: block">
-        <div
-          style="position: absolute; inset: 0 0 auto 0; height: 200px; background: linear-gradient(180deg, rgba(238,241,247,0.55), rgba(238,241,247,0))"
-          aria-hidden="true"></div>
-        <div
-          style="position: relative; display: flex; justify-content: flex-end; align-items: center; gap: 40px; padding: 48px 9vw 0 48px">
-          <nav class="navlinks" aria-label="Secciones" style="gap: 36px">
-            <a href="casos-de-exito.html" style="color: #1B2645; text-decoration: none; font-size: 16px">Casos de
-              éxito</a>
-            <a href="como-trabajamos.html" style="color: #1B2645; text-decoration: none; font-size: 16px">Cómo
-              trabajamos</a>
-            <a href="blog.html" style="color: #1B2645; text-decoration: none; font-size: 16px">Blog</a>
-            <a href="contacto.html" style="color: #1B2645; text-decoration: none; font-size: 16px">Contacto</a>
-          </nav>
-          <button class="menu-btn" data-menu aria-label="Abrir menú" aria-expanded="false"
-            style="position: relative; width: 72px; height: 44px; border-radius: 999px; border: none; background: #EEF1F7; color: #1B2645; cursor: pointer; display: flex; align-items: center; justify-content: center">
-            <svg width="24" height="10" viewBox="0 0 24 10" fill="none" stroke="currentColor" stroke-width="1.6"
-              aria-hidden="true">
-              <path d="M1 1h22M1 9h22" />
-            </svg>
-            <span
-              style="position: absolute; top: -2px; right: -6px; width: 6px; height: 6px; border-radius: 50%; background: #4CB200"></span>
-          </button>
-        </div>
-
-        <div class="hero-card"
-          style="position: absolute; left: 16%; right: 9vw; bottom: 56px; display: flex; flex-direction: column; gap: 10px; align-items: stretch">
-          <div class="rec-track" aria-live="off" style="display: grid">
-            <figure class="glass rec-slide"
-              style="flex: 1; margin: 0; display: flex; gap: 20px; align-items: center; padding: 18px; border-radius: 14px; color: #fff">
-              <img src="assets/img/testimonios/guillermo-diaz.svg" alt=""
-                style="flex: none; width: 88px; height: 88px; border-radius: 8px; display: block">
-              <span style="display: flex; flex-direction: column; gap: 8px">
-                <span style="font-size: 12px; color: #DCE3F1">Lo que dicen de nosotros</span>
-                <blockquote style="margin: 0; font-size: 18px; line-height: 1.35">“Pasamos de una recepción de equipos
-                  desordenada a tener todo el servicio bajo control.”</blockquote>
-                <figcaption style="font-size: 13px; line-height: 1.4; color: #DCE3F1"><strong
-                    style="font-weight: 600; color: #fff">Guillermo Díaz</strong>, Gerente general en Ecompu
-                </figcaption>
-              </span>
-            </figure>
-            <figure class="glass rec-slide is-off"
-              style="flex: 1; margin: 0; display: flex; gap: 20px; align-items: center; padding: 18px; border-radius: 14px; color: #fff">
-              <img src="assets/img/testimonios/diego-falcon.svg" alt=""
-                style="flex: none; width: 88px; height: 88px; border-radius: 8px; display: block">
-              <span style="display: flex; flex-direction: column; gap: 8px">
-                <span style="font-size: 12px; color: #DCE3F1">Lo que dicen de nosotros</span>
-                <blockquote style="margin: 0; font-size: 18px; line-height: 1.35">“Los pedidos ya no se pierden camino a
-                  la cocina y el cierre del día está listo sin sumar a mano.”</blockquote>
-                <figcaption style="font-size: 13px; line-height: 1.4; color: #DCE3F1"><strong
-                    style="font-weight: 600; color: #fff">Diego Falcón</strong>, Gerente en Recreo Turístico Panchito
-                  Falcón</figcaption>
-              </span>
-            </figure>
-            <figure class="glass rec-slide is-off"
-              style="flex: 1; margin: 0; display: flex; gap: 20px; align-items: center; padding: 18px; border-radius: 14px; color: #fff">
-              <img src="assets/img/testimonios/julio-collantes.svg" alt=""
-                style="flex: none; width: 88px; height: 88px; border-radius: 8px; display: block">
-              <span style="display: flex; flex-direction: column; gap: 8px">
-                <span style="font-size: 12px; color: #DCE3F1">Lo que dicen de nosotros</span>
-                <blockquote style="margin: 0; font-size: 18px; line-height: 1.35">“Antes no sabíamos de quién era cada
-                  celular. Hoy todo está rotulado y lo entregamos sin ninguna duda.”</blockquote>
-                <figcaption style="font-size: 13px; line-height: 1.4; color: #DCE3F1"><strong
-                    style="font-weight: 600; color: #fff">Julio Collantes</strong>, Gerente en Tingo Móvil</figcaption>
-              </span>
-            </figure>
-            <figure class="glass rec-slide is-off"
-              style="flex: 1; margin: 0; display: flex; gap: 20px; align-items: center; padding: 18px; border-radius: 14px; color: #fff">
-              <img src="assets/img/testimonios/wilmer-caldas.svg" alt=""
-                style="flex: none; width: 88px; height: 88px; border-radius: 8px; display: block">
-              <span style="display: flex; flex-direction: column; gap: 8px">
-                <span style="font-size: 12px; color: #DCE3F1">Lo que dicen de nosotros</span>
-                <blockquote style="margin: 0; font-size: 18px; line-height: 1.35">“Antes mandaba capturas a cada cliente
-                  desde mi computadora. Ahora sus fotos les llegan al instante y eligen las que quieren.”</blockquote>
-                <figcaption style="font-size: 13px; line-height: 1.4; color: #DCE3F1"><strong
-                    style="font-weight: 600; color: #fff">Wilmer Caldas</strong>, Gerente en WC Producción Digital
-                </figcaption>
-              </span>
-            </figure>
-          </div>
-          <div class="rec-nav"
-            style="display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 8px">
-            <button id="rec-prev" aria-label="Recomendación anterior"
-              style="width: 32px; height: 32px; border: none; background: transparent; color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0"><svg
-                width="14" height="12" viewBox="0 0 14 12" fill="none" stroke="currentColor" stroke-width="1.3"
+    <div class="hx-pin">
+      <div class="hx-stick">
+        <div class="hx-navbar">
+          <div class="wrap hx-top">
+            <a href="index.html" aria-label="Rextri, inicio" style="display: block"><svg class="rx-logo" role="img"
+                aria-hidden="true" focusable="false" style="height: 28px; width: auto; display: block; color: #000"
+                xmlns="http://www.w3.org/2000/svg" viewBox="15 55 1385 285">
+                <path fill="currentColor"
+                  d="M1369.4,63.6c10.6-3.1,23.3,3,26.3,13.9c5.1,13-5.5,29.4-19.6,29.1c-12.7,1-24-11.2-22.9-23.6 C1354.1,74.1,1360.8,66.1,1369.4,63.6L1369.4,63.6z" />
+                <path fill="currentColor"
+                  d="M1393.4,144c0.2-6.8-5.5-13.8-12.6-13.8c-8.1,0.1-19.2-2.4-23.7,6.5c-2.5,4.5-2.6,9.8-2.7,14.8 c-0.1,52.1,0,104.3-0.1,156.4c0.2,6.6-1.1,13.8,2.9,19.7l-0.1,0.6c5.4,7.7,15.7,5.1,23.8,5.2c7.4,0.1,12.9-7.4,12.4-14.4 C1393.3,260.8,1393.4,202.4,1393.4,144L1393.4,144z" />
+                <path fill="currentColor"
+                  d="M1103.7,300c-3.8-2.9-8.3-3.6-12.9-3.7c-2.4,0-11.3,0.3-15.5,0.2c-3.2,0-35.5,1.6-47.1-4.7 c-11.3-5.3-16.8-18.4-16.8-30.4c-0.1-16.7-0.1-80.3-0.1-95.4c28.2-0.3,56.3,0.1,84.4-0.3c5.3,0.3,10.2-3.9,12.1-8.7 c1-6.1,0.7-12.4,0.1-18.6c-1.4-6.3-7.8-10-13.9-9.9c-27.6-0.1-55.2,0-82.7,0.1c-0.3-16.7,0-53.8-0.4-55.5 c-3.8-14.3-35.5-15.1-38,8.5c-0.4,4.2-0.4,40.7-0.4,46.9c-3.9,0.3-18.8,0-22.3,0c-10.3,0-14,4.8-14.2,10.6 c-0.1,3.7,0.1,15.7,0.1,16.2c0,4.3,4,10.2,12.1,10.2c4.2,0,20.4,0.1,24.4,0.1c0.1,14.5-0.2,82.9,0.5,102.5 c0.9,23.6,14.8,46.5,36,57.4c8.7,5.2,18.4,7.4,28.3,8.2c5.2,0.4,55.4,0.3,60-0.5c4.9-0.7,9.1-3.3,10.2-9.2 c0.3-1.6,0.9-14.4,0.2-17.3C1107.3,304.3,1106.1,301.9,1103.7,300L1103.7,300z" />
+                <path fill="currentColor"
+                  d="M301,287.4c-16.8-18.4-37.1-37.5-54.1-55.8c-0.9-0.9,0-3,1.3-3c25.4,0.5,56.7-10.6,71.2-39.8 c16.9-34.2,14.3-80-14.6-106.2c-15.5-14.3-36.7-22.3-57.8-22.4c-62.1,1.1-124.2,0.2-186.2,0.7c-5.1,0.2-10.2,2.6-12.9,7.1 c-3.7,4.8-2.7,11.1-2.9,16.8c-0.5,7.5,6.1,15.2,13.9,14.6c44,0.2,88.1-0.3,132.2,0.4c18.6-0.3,37.3-0.6,56,0.2 c17.1,0,32.7,11.7,39.8,26.8c9.3,21.2,0.3,48.6-20.4,59.3c-7.5,4.8-16.6,4.6-25.1,4.7c-11,0-22.2,0-33.2-0.1 c-48.5-0.3-97-0.2-145.4-0.2c-14.9,0-17.8,9.2-17.8,17.2c0,37.8-0.2,75.6,0.1,113.4c-0.1,5.6,3.7,11,9,12.7 c5.5,1.8,13.6,1.3,19.5,0.1c8.4-2.7,10.7-7.6,10.7-14.6c-0.1-29.7,0.4-59.3,0-89c35.7-1.1,71.4-0.3,107.1-0.5 c30.1,33.2,61.3,65.5,91.2,98.9c2.8,3.6,6.7,4.9,10.9,5.2c4.2,0.3,20.9,0.3,24.6-0.1c2.8-0.3,5.4-1,7.6-3 c3.7-3.8,4.4-10.5,1.2-14.8C318.8,305.9,310,296.5,301,287.4L301,287.4z" />
+                <path fill="currentColor"
+                  d="M602.1,170.6c-10.1-20.1-30-34.2-51.7-39.3c-3.1-0.7-6.1-1.1-9.2-1.6c-9.6-1.5-84.9-0.9-92.9,0.3 c-3.1,0.4-6.2,1.1-9.3,1.9c-25.8,4.7-49,21.6-62.4,44.1c-14.6,22.4-16.6,50.5-13.5,76.5c2.3,21,12.9,40.4,27.4,55.4 c18.3,17.3,43.5,27.1,68.8,26.6c41,0.1,81.9,0,122.9,0c5.9-0.3,13-0.3,17.2-5.4c4.7-6.5,4.5-15.5,2.4-23c-1.7-6-6.7-9.5-13.9-9.5 c-34.8,0-123.8,1.1-133.3,0c-2.7-0.3-5.4-0.9-8.1-1.7c-19.7-5.1-37.1-20.4-41.9-40.5c64.1-1.2,128.2-0.4,192.3-0.8 c6.5-0.1,11.2-5.6,13.6-11.1l0.1-2.7C611.4,216.6,613.5,191.7,602.1,170.6L602.1,170.6z M404,215.9c0.2-10.8,6.1-20.6,12.9-28.6 c11.7-12.8,28.6-21.2,46.1-21.3c5,0,57.8-0.1,63.4-0.1c17-0.1,34.7,9.2,41.9,25.1c3.7,7.7,4.1,16.4,4.4,24.8 C516.4,215.6,460.2,215.7,404,215.9L404,215.9z" />
+                <path fill="currentColor"
+                  d="M1308.9,132.3c-6.6-5.2-15.4-3.3-23.1-3.7c-8.5,0.1-45.7-0.1-55.8,0.6c-40,2.5-75.7,35.1-81.8,74.8 c-0.1,0.9-0.5,4.3-0.5,4.7c-0.4,6.8-0.4,58.3-0.5,62c0.3,16.8-0.4,33.6,0.3,50.4c0.2,3.6,0.6,7.3,3.1,9.9 c1.2,1.3,3.5,2.4,5.6,2.8c0.4,0.1,15.8,0,17.5,0c5.8,0,12.6-4.3,12.6-16.3c-0.2-30.4-0.1-60.9-0.1-91.4c-0.1-8.9,0.5-18,4.3-26.1 c7.5-18.8,26.4-31.7,46.2-33.8c0.5,0,1-0.1,1.5-0.1c9.5-0.2,50.7-0.1,61.9-0.4c6.4-0.2,13.1-5.3,13-12.2 C1313,146.4,1315,137.6,1308.9,132.3L1308.9,132.3z" />
+                <path class="rx-x" fill="currentColor"
+                  d="M788.5,215.5c-0.8-0.7-76.2-79.2-77.6-80.4c-2.7-2.2-6-4.3-9.4-4.3c-9.5,0-29.6,0.1-36.9,0.1 c-9.9,0-12.9,10.7-7.4,16.3c27.3,27.4,55.7,56,82.9,83.5c0.6,0.6,0.6,3,0,3.6c-13.8,14.3-69.1,67.5-81.9,80.8 c-6,5.1-4.1,16.7,4.2,18c7.8,0.7,35.4,0.5,37.4,0.5c3.5,0,6.9-0.3,9.4-3.1c27.7-28.7,53.9-55.3,81.9-83.8 c5.2-5.4,5.5-9.1,5.5-14.5C796.4,226.9,797.3,223.5,788.5,215.5L788.5,215.5z" />
+                <path class="rx-x" fill="currentColor"
+                  d="M885.7,130.9c9.9,0,12.9,10.7,7.4,16.3c-23,23.1-48.6,49.9-71.9,73.5c-1.2,1.2-3.2,1.2-4.4,0.1l-28.8-27.2 c-1-0.9-1-2.5-0.1-3.4c21.7-22.6,52.2-54.3,53.1-55c2.7-2.2,6-4.3,9.4-4.3L885.7,130.9L885.7,130.9z" />
+                <path class="rx-x" fill="currentColor"
+                  d="M891.9,315.2c6,5.1,4.1,16.7-4.2,18c-7.8,0.7-33.4,0.5-35.3,0.5c-3.6,0-7.1-0.2-9.7-3.1 c-17.9-18.6-35.5-36.7-53.1-54.6c-1.2-1.2-1.2-3.2,0-4.5l26.8-28.2c1.1-1.2,3-1.2,4.2-0.1C841.8,264.2,881.2,304.2,891.9,315.2 L891.9,315.2z" />
+              </svg></a>
+            <nav class="navlinks" aria-label="Secciones" style="gap: 36px">
+              <a href="pages/nuestros-clientes.html"
+                style="color: #1b2645; text-decoration: none; font-size: 16px">Nuestros clientes</a>
+              <a href="pages/como-trabajamos.html" style="color: #1b2645; text-decoration: none; font-size: 16px">Cómo
+                trabajamos</a>
+              <a href="pages/casos-de-exito.html" style="color: #1b2645; text-decoration: none; font-size: 16px">Casos
+                de éxito</a>
+              <a href="pages/contacto.html" style="color: #1b2645; text-decoration: none; font-size: 16px">Contacto</a>
+            </nav>
+            <button class="menu-btn" data-menu aria-label="Abrir menú" aria-expanded="false" style="
+                  width: 64px;
+                  height: 44px;
+                  border-radius: 999px;
+                  border: 1px solid #c9d2e6;
+                  background: #fff;
+                  color: #1b2645;
+                  cursor: pointer;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                ">
+              <svg width="22" height="10" viewBox="0 0 24 10" fill="none" stroke="currentColor" stroke-width="1.6"
                 aria-hidden="true">
-                <path d="M14 6H1M6 1L1 6l5 5" />
-              </svg></button>
-            <span class="rec-dot" style="border-radius: 50%; background: #fff"></span><span class="rec-dot"
-              style="border-radius: 50%; background: #fff"></span><span class="rec-dot"
-              style="border-radius: 50%; background: #fff"></span><span class="rec-dot"
-              style="border-radius: 50%; background: #fff"></span>
-            <button id="rec-next" aria-label="Siguiente recomendación"
-              style="width: 32px; height: 32px; border: none; background: transparent; color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0"><svg
-                width="14" height="12" viewBox="0 0 14 12" fill="none" stroke="currentColor" stroke-width="1.3"
-                aria-hidden="true">
-                <path d="M0 6h13M8 1l5 5-5 5" />
-              </svg></button>
+                <path d="M1 1h22M1 9h22" />
+              </svg>
+            </button>
           </div>
         </div>
+        <header class="hx">
+          <div class="hx-bg" aria-hidden="true">
+            <canvas id="hx-sphere"></canvas>
+          </div>
+          <div class="wrap hx-main">
+            <p class="hx-eyebrow">
+              <span aria-hidden="true"></span>Automatizaciones y soluciones
+              personalizadas
+            </p>
+            <h1 class="hx-title">
+              <span class="hx-l">Ayudamos a las empresas</span>
+              <span class="hx-l">a trabajar de forma</span>
+              <span class="hx-word circled tw-wrap">inteligente<svg viewBox="0 0 300 100" preserveAspectRatio="none"
+                  aria-hidden="true">
+                  <defs>
+                    <mask id="hx-mk" maskUnits="userSpaceOnUse" x="-20" y="-20" width="340" height="140">
+                      <path class="hx-m" pathLength="1"
+                        d="M9.66 45.43 L12.61 42.64 L16.09 39.88 L20.09 37.17 L24.60 34.52 L29.59 31.94 L35.04 29.43 L40.94 27.02 L47.26 24.69 L53.98 22.48 L61.07 20.37 L68.50 18.39 L76.25 16.54 L84.28 14.83 L92.57 13.26 L101.08 11.84 L109.78 10.58 L118.63 9.47 L127.61 8.53 L136.67 7.76 L145.78 7.16 L154.91 6.74 L164.02 6.48 L173.08 6.41 L182.05 6.51 L190.89 6.79 L199.58 7.24 L208.07 7.86 L216.34 8.66 L224.35 9.62 L232.08 10.75 L239.49 12.03 L246.55 13.47 L253.24 15.06 L259.52 16.79 L265.39 18.66 L270.81 20.66 L275.76 22.78 L280.23 25.01 L284.19 27.35 L287.63 29.78 L290.54 32.30 L292.91 34.89 L294.73 37.55 L295.98 40.27 L296.67 43.03 L296.79 45.82 L296.35 48.64 L295.34 51.47 L293.77 54.31 L291.64 57.14 L288.96 59.94 L285.75 62.72 L282.01 65.45 L277.76 68.13 L273.02 70.75 L267.80 73.30 L262.13 75.76 L256.02 78.14 L249.50 80.41 L242.60 82.57 L235.29 84.59 L227.58 86.44 L219.56 88.13 L211.29 89.66 L202.81 91.03 L194.17 92.23 L185.39 93.26 L176.51 94.11 L167.59 94.80 L158.65 95.30 L149.74 95.63 L140.89 95.78 L132.13 95.75 L123.51 95.56 L115.06 95.19 L106.81 94.65 L98.79 93.95 L91.04 93.09 L83.59 92.07 L76.46 90.91 L69.68 89.60 L63.28 88.16 L57.27 86.59 L51.69 84.90 L46.54 83.10 L41.85 81.20 L37.63 79.20 L33.89 77.12 L30.65 74.97 L27.91 72.74 L25.69 70.47 L23.97 68.15 L22.77 65.79 L22.09 63.41 L21.92 61.02 L22.26 58.62 L23.09 56.23 L24.43 53.85 L26.24 51.50 L28.52 49.19 L31.26 46.92 L34.43 44.70 L38.03 42.54 L42.02 40.45 L46.40 38.44 L51.13 36.52 L56.20 34.69 L61.57 32.95 L67.23 31.32 L73.14 29.79"
+                        fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+                    </mask>
+                  </defs>
+                  <path class="hx-swoosh"
+                    d="M9.68 45.45 L11.17 44.14 L12.78 42.83 L14.51 41.54 L16.37 40.26 L18.34 38.99 L20.44 37.73 L22.66 36.49 L25.00 35.26 L27.46 34.05 L30.03 32.86 L32.72 31.69 L35.52 30.53 L38.42 29.40 L41.44 28.30 L44.55 27.21 L47.77 26.15 L51.08 25.12 L54.49 24.12 L57.99 23.14 L61.58 22.19 L65.25 21.27 L69.00 20.38 L72.81 19.45 L76.70 18.55 L80.66 17.68 L84.68 16.84 L88.78 16.05 L92.93 15.28 L97.13 14.56 L101.39 13.87 L105.70 13.22 L110.05 12.61 L114.44 12.04 L118.87 11.53 L123.32 11.05 L127.80 10.61 L132.31 10.22 L136.83 9.87 L141.36 9.56 L145.90 9.29 L150.45 9.07 L154.99 8.89 L159.53 8.76 L164.06 8.66 L168.58 8.62 L173.08 8.61 L177.55 8.65 L182.00 8.73 L186.42 8.86 L190.80 9.03 L195.14 9.24 L199.44 9.50 L203.68 9.80 L207.88 10.14 L212.02 10.53 L216.09 10.95 L220.10 11.42 L224.05 11.93 L227.92 12.48 L231.71 13.07 L235.42 13.70 L239.05 14.36 L242.59 15.07 L246.03 15.81 L249.38 16.58 L252.64 17.40 L255.79 18.24 L258.84 19.12 L261.77 20.03 L264.60 20.98 L267.31 21.95 L269.90 22.95 L272.37 23.98 L274.72 25.03 L276.95 26.10 L279.04 27.20 L281.00 28.32 L282.83 29.46 L284.53 30.61 L286.08 31.77 L287.50 32.94 L288.78 34.12 L289.92 35.30 L290.92 36.48 L291.78 37.65 L292.50 38.82 L293.10 39.98 L293.56 41.13 L293.90 42.27 L294.12 43.40 L294.22 44.53 L294.21 45.67 L294.08 46.83 L293.84 48.00 L293.47 49.18 L292.97 50.40 L292.35 51.63 L291.58 52.88 L290.69 54.15 L289.65 55.44 L288.48 56.74 L287.16 58.04 L285.71 59.35 L284.12 60.66 L282.40 61.97 L280.54 63.28 L278.55 64.58 L276.43 65.87 L274.18 67.15 L271.81 68.42 L269.32 69.68 L266.70 70.91 L263.97 72.13 L261.13 73.34 L258.17 74.52 L255.11 75.68 L251.95 76.81 L248.68 77.92 L245.31 79.01 L241.85 80.06 L238.31 81.09 L234.64 82.06 L230.87 83.00 L227.01 83.90 L223.07 84.76 L219.06 85.58 L214.99 86.37 L210.85 87.11 L206.67 87.82 L202.43 88.48 L198.16 89.10 L193.84 89.68 L189.49 90.22 L185.11 90.71 L180.71 91.17 L176.30 91.58 L171.86 91.94 L167.42 92.27 L162.98 92.55 L158.54 92.78 L154.10 92.97 L149.67 93.12 L145.26 93.23 L140.87 93.29 L136.50 93.30 L132.17 93.28 L127.86 93.21 L123.59 93.10 L119.37 92.94 L115.19 92.75 L111.07 92.51 L106.99 92.23 L102.98 91.91 L99.03 91.55 L95.15 91.15 L91.34 90.71 L87.60 90.24 L83.94 89.73 L80.36 89.18 L76.87 88.59 L73.47 87.97 L70.16 87.32 L66.94 86.63 L63.82 85.91 L60.80 85.17 L57.89 84.39 L55.08 83.58 L52.39 82.75 L49.80 81.88 L47.33 81.00 L44.98 80.09 L42.73 79.18 L40.60 78.27 L38.58 77.35 L36.68 76.40 L34.91 75.44 L33.27 74.46 L31.74 73.47 L30.35 72.47 L29.08 71.46 L27.94 70.44 L26.92 69.41 L26.03 68.38 L25.26 67.35 L24.61 66.31 L24.08 65.27 L23.67 64.23 L23.38 63.18 L23.20 62.13 L23.14 61.06 L23.19 59.99 L23.36 58.89 L23.64 57.79 L24.05 56.67 L24.58 55.53 L25.23 54.39 L26.00 53.24 L26.90 52.08 L27.92 50.93 L29.06 49.77 L30.31 48.62 L31.69 47.48 L33.17 46.35 L34.77 45.22 L36.48 44.11 L38.29 43.02 L40.21 41.93 L42.23 40.87 L44.34 39.82 L46.55 38.80 L48.85 37.79 L51.24 36.80 L53.72 35.84 L56.27 34.90 L58.91 33.99 L61.62 33.10 L64.40 32.24 L67.25 31.40 L70.17 30.59 L73.15 29.82 L73.13 29.77 L70.14 30.49 L67.21 31.23 L64.33 32.00 L61.53 32.80 L58.79 33.62 L56.12 34.47 L53.53 35.34 L51.02 36.23 L48.59 37.15 L46.25 38.09 L43.99 39.06 L41.82 40.04 L39.74 41.04 L37.76 42.07 L35.88 43.11 L34.09 44.17 L32.41 45.25 L30.83 46.35 L29.35 47.47 L27.99 48.60 L26.73 49.76 L25.58 50.93 L24.54 52.11 L23.62 53.32 L22.82 54.55 L22.14 55.80 L21.58 57.06 L21.15 58.35 L20.86 59.66 L20.70 60.98 L20.68 62.31 L20.80 63.64 L21.06 64.98 L21.46 66.31 L22.01 67.64 L22.69 68.95 L23.50 70.25 L24.45 71.53 L25.54 72.79 L26.75 74.03 L28.09 75.25 L29.56 76.46 L31.15 77.64 L32.87 78.80 L34.71 79.94 L36.68 81.06 L38.76 82.15 L40.96 83.22 L43.29 84.24 L45.75 85.21 L48.31 86.15 L50.98 87.06 L53.76 87.94 L56.65 88.80 L59.64 89.62 L62.73 90.41 L65.92 91.16 L69.20 91.89 L72.58 92.57 L76.05 93.22 L79.60 93.84 L83.24 94.42 L86.96 94.96 L90.75 95.46 L94.62 95.92 L98.56 96.35 L102.56 96.73 L106.63 97.07 L110.75 97.37 L114.93 97.63 L119.16 97.84 L123.43 98.02 L127.75 98.15 L132.10 98.23 L136.49 98.27 L140.91 98.27 L145.35 98.23 L149.81 98.13 L154.28 98.00 L158.77 97.82 L163.26 97.59 L167.76 97.32 L172.25 97.01 L176.73 96.65 L181.20 96.25 L185.66 95.80 L190.09 95.31 L194.49 94.78 L198.86 94.20 L203.20 93.58 L207.49 92.92 L211.74 92.21 L215.93 91.46 L220.07 90.68 L224.14 89.85 L228.15 88.98 L232.08 88.07 L235.94 87.12 L239.71 86.12 L243.34 85.07 L246.88 84.00 L250.32 82.89 L253.67 81.76 L256.92 80.59 L260.07 79.40 L263.12 78.19 L266.06 76.95 L268.90 75.68 L271.62 74.39 L274.23 73.08 L276.72 71.75 L279.09 70.39 L281.35 69.02 L283.48 67.62 L285.49 66.21 L287.38 64.77 L289.13 63.32 L290.76 61.84 L292.26 60.35 L293.63 58.83 L294.86 57.29 L295.95 55.74 L296.90 54.16 L297.71 52.55 L298.36 50.93 L298.86 49.29 L299.20 47.63 L299.38 45.97 L299.38 44.31 L299.22 42.65 L298.89 41.02 L298.40 39.41 L297.75 37.83 L296.95 36.28 L296.00 34.77 L294.90 33.30 L293.67 31.87 L292.31 30.48 L290.81 29.12 L289.18 27.79 L287.43 26.50 L285.55 25.24 L283.54 24.01 L281.42 22.82 L279.17 21.66 L276.80 20.53 L274.32 19.43 L271.72 18.37 L269.01 17.34 L266.18 16.35 L263.25 15.39 L260.21 14.47 L257.07 13.58 L253.83 12.73 L250.49 11.91 L247.06 11.14 L243.54 10.40 L239.92 9.70 L236.23 9.04 L232.45 8.42 L228.59 7.84 L224.66 7.31 L220.66 6.81 L216.59 6.36 L212.46 5.95 L208.26 5.58 L204.02 5.25 L199.72 4.97 L195.37 4.73 L190.98 4.54 L186.56 4.39 L182.09 4.28 L177.60 4.22 L173.08 4.21 L168.54 4.23 L163.98 4.30 L159.41 4.42 L154.83 4.58 L150.25 4.78 L145.66 5.03 L141.08 5.32 L136.51 5.66 L131.95 6.04 L127.41 6.46 L122.89 6.92 L118.39 7.42 L113.93 7.97 L109.50 8.54 L105.11 9.16 L100.76 9.81 L96.46 10.51 L92.21 11.24 L88.01 12.01 L83.88 12.82 L79.80 13.66 L75.79 14.54 L71.86 15.46 L68.00 16.40 L64.23 17.46 L60.55 18.56 L56.96 19.68 L53.46 20.84 L50.06 22.02 L46.75 23.23 L43.54 24.47 L40.44 25.73 L37.45 27.02 L34.56 28.33 L31.79 29.67 L29.14 31.02 L26.60 32.39 L24.19 33.79 L21.90 35.20 L19.75 36.62 L17.72 38.06 L15.82 39.51 L14.06 40.97 L12.44 42.44 L10.96 43.92 L9.64 45.41Z"
+                    fill="#1B2645" mask="url(#hx-mk)" />
+                </svg><svg class="hx-spark" width="34" height="34" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z" fill="#4CB200" />
+                </svg></span>
+            </h1>
+            <p class="hx-sub">
+              Detectamos lo que frena tu operación y lo mejoramos para que la
+              gerencia se enfoque en lo estratégico.
+            </p>
+            <div class="hx-ctas">
+              <a href="pages/contacto.html" class="btn btn-leaf"><span class="ib-dot" aria-hidden="true"></span><span
+                  class="ib-t">Agenda tu diagnóstico gratis</span><span class="ib-h" aria-hidden="true">Agenda tu
+                  diagnóstico gratis
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg></span></a>
+            </div>
+          </div>
+        </header>
       </div>
-    </header>
+    </div>
 
-    <!-- ============ TECNOLOGÍAS ============ -->
-    <section data-no-rv aria-label="Tecnologías con las que trabajamos"
-      style="background: #F5F6F8; padding: 72px 0; display: flex; align-items: center; overflow: hidden">
-      <div class="tech-viewport" style="flex: 1; min-width: 0; overflow: hidden">
-        <div class="tech-track" style="display: flex; width: max-content">
-          <ul class="tech-list"
-            style="list-style: none; margin: 0; padding: 0 28px; display: flex; align-items: center; gap: 56px; flex: none">
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">AWS</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">Google
-                Cloud</span><span aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">Docker</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">n8n</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">OpenAI</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">WhatsApp
-                API</span><span aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">React
-                Native</span><span aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">React</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">Node.js</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">TypeScript</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">PostgreSQL</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">MongoDB</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">Python</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-          </ul>
-          <ul class="tech-list" aria-hidden="true"
-            style="list-style: none; margin: 0; padding: 0 28px; display: flex; align-items: center; gap: 56px; flex: none">
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">AWS</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">Google
-                Cloud</span><span aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">Docker</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">n8n</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">OpenAI</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">WhatsApp
-                API</span><span aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">React
-                Native</span><span aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">React</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">Node.js</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">TypeScript</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">PostgreSQL</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">MongoDB</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-            <li class="tech-item" style="display: flex; align-items: center; gap: 56px; flex: none"><span
-                class="disp tech-name"
-                style="font-size: 24px; font-weight: 500; color: #4A5573; white-space: nowrap; letter-spacing: -0.01em">Python</span><span
-                aria-hidden="true"
-                style="width: 6px; height: 6px; border-radius: 50%; background: #AFBFE3; flex: none"></span></li>
-          </ul>
+    <!-- ============ PROPUESTA DE VALOR ============ -->
+    <section class="dark" id="sonar-host" style="
+          background: #1b2645;
+          color: #fff;
+          padding: 112px 0;
+          position: relative;
+          overflow: hidden;
+        ">
+      <canvas id="sonar-canvas" aria-hidden="true" style="
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            display: block;
+          "></canvas>
+      <div aria-hidden="true" style="
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background: radial-gradient(
+              ellipse 60% 45% at 30% 22%,
+              rgba(27, 38, 69, 0.85) 0%,
+              rgba(27, 38, 69, 0) 100%
+            );
+          "></div>
+      <div class="wrap" style="
+            display: flex;
+            flex-direction: column;
+            gap: 72px;
+            position: relative;
+          ">
+        <h2 class="big" style="font-size: 60px; line-height: 1.05">
+          <span class="one-line">Tu equipo, enfocado en lo que genera valor.</span><br /><span
+            style="color: #afbfe3">Nosotros automatizamos el resto.</span>
+        </h2>
+        <div style="
+              background: #eef1f7;
+              color: #1b2645;
+              border-radius: 24px;
+              overflow: hidden;
+            ">
+          <div class="feat-top">
+            <div class="feat-cell" style="
+                  padding: 48px 40px;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 20px;
+                ">
+              <p style="
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    font-size: 14px;
+                    color: #4a5573;
+                  ">
+                <span style="
+                      width: 8px;
+                      height: 8px;
+                      border-radius: 50%;
+                      background: #4cb200;
+                      flex: none;
+                    "></span>Profundidad
+              </p>
+              <h3 style="font-size: 26px; line-height: 1.2">
+                Entendemos tu operación
+              </h3>
+              <p style="
+                    font-size: 16px;
+                    line-height: 1.6;
+                    color: #3d4866;
+                    max-width: 340px;
+                  ">
+                Diseñamos a partir de cómo opera realmente tu empresa, con sus
+                excepciones, aprobaciones y reglas de negocio.
+              </p>
+            </div>
+            <div class="feat-cell" style="
+                  padding: 48px 40px;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 20px;
+                ">
+              <p style="
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    font-size: 14px;
+                    color: #4a5573;
+                  ">
+                <span style="
+                      width: 8px;
+                      height: 8px;
+                      border-radius: 50%;
+                      background: #4cb200;
+                      flex: none;
+                    "></span>Propiedad
+              </p>
+              <h3 style="font-size: 26px; line-height: 1.2">
+                Construimos a tu medida
+              </h3>
+              <p style="
+                    font-size: 16px;
+                    line-height: 1.6;
+                    color: #3d4866;
+                    max-width: 340px;
+                  ">
+                Sin soluciones genéricas: cada desarrollo se integra con tus
+                sistemas y con la forma en que tu equipo ya trabaja.
+              </p>
+            </div>
+            <div class="feat-cell" style="
+                  padding: 48px 40px;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 20px;
+                ">
+              <p style="
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    font-size: 14px;
+                    color: #4a5573;
+                  ">
+                <span style="
+                      width: 8px;
+                      height: 8px;
+                      border-radius: 50%;
+                      background: #4cb200;
+                      flex: none;
+                    "></span>Alcance
+              </p>
+              <h3 style="font-size: 26px; line-height: 1.2">
+                Crecemos contigo
+              </h3>
+              <p style="
+                    font-size: 16px;
+                    line-height: 1.6;
+                    color: #3d4866;
+                    max-width: 340px;
+                  ">
+                Empiezas con un proceso y, con resultados comprobados, escalas
+                al resto de la empresa. Lo que construimos en un área se
+                aprovecha en las demás.
+              </p>
+            </div>
+          </div>
+          <div class="feat-bot">
+            <div class="feat-cell" style="
+                  padding: 40px;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 14px;
+                ">
+              <p class="disp" style="
+                    font-size: 56px;
+                    line-height: 1;
+                    letter-spacing: -0.03em;
+                  ">
+                <span data-to="40">40</span><span style="color: #4cb200">+</span>
+              </p>
+              <p style="font-size: 15px; line-height: 1.4; color: #3d4866">
+                procesos automatizados al mes
+              </p>
+            </div>
+            <div class="feat-cell" style="
+                  padding: 40px;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 14px;
+                ">
+              <p class="disp" style="
+                    font-size: 56px;
+                    line-height: 1;
+                    letter-spacing: -0.03em;
+                  ">
+                <span data-to="80">80</span><span style="color: #4cb200">%</span>
+              </p>
+              <p style="font-size: 15px; line-height: 1.4; color: #3d4866">
+                de tareas resueltas sin intervención manual
+              </p>
+            </div>
+            <div class="feat-cell" style="
+                  padding: 40px;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 14px;
+                ">
+              <p class="disp" style="
+                    font-size: 56px;
+                    line-height: 1;
+                    letter-spacing: -0.03em;
+                  ">
+                <span data-to="35">35</span><span style="color: #4cb200">%</span>
+              </p>
+              <p style="font-size: 15px; line-height: 1.4; color: #3d4866">
+                de reducción de costos operativos
+              </p>
+            </div>
+            <div class="feat-cell" style="
+                  padding: 40px;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 14px;
+                ">
+              <p class="disp" style="
+                    font-size: 56px;
+                    line-height: 1;
+                    letter-spacing: -0.03em;
+                  ">
+                <span data-to="3">3</span><span style="color: #4cb200">x</span>
+              </p>
+              <p style="font-size: 15px; line-height: 1.4; color: #3d4866">
+                más capacidad sin sumar personal
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ PROPUESTA DE VALOR ============ -->
-    <section class="dark" id="sonar-host"
-      style="background: #1B2645; color: #fff; padding: 112px 0; position: relative; overflow: hidden">
-      <canvas id="sonar-canvas" aria-hidden="true"
-        style="position: absolute; inset: 0; pointer-events: none; display: block"></canvas>
-      <div aria-hidden="true"
-        style="position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 60% 45% at 30% 22%, rgba(27,38,69,0.85) 0%, rgba(27,38,69,0) 100%)">
-      </div>
-      <div class="wrap" style="display: flex; flex-direction: column; gap: 72px; position: relative">
-        <h2 class="big" style="font-size: 60px; line-height: 1.05"><span class="one-line">Tu equipo, enfocado en lo que
-            genera valor.</span><br><span style="color: #AFBFE3">Nosotros automatizamos el resto.</span></h2>
-        <div style="background: #EEF1F7; color: #1B2645; border-radius: 24px; overflow: hidden">
-          <div class="feat-top">
-            <div class="feat-cell" style="padding: 48px 40px; display: flex; flex-direction: column; gap: 20px">
-              <p style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: #4A5573"><span
-                  style="width: 8px; height: 8px; border-radius: 50%; background: #4CB200; flex: none"></span>Profundidad
-              </p>
-              <h3 style="font-size: 26px; line-height: 1.2">Entendemos tu realidad</h3>
-              <p style="font-size: 16px; line-height: 1.6; color: #3D4866; max-width: 340px">Diseñamos sobre cómo
-                trabaja tu empresa de verdad, con sus excepciones, aprobaciones y reglas de negocio, no sobre un manual
-                ideal.</p>
-            </div>
-            <div class="feat-cell" style="padding: 48px 40px; display: flex; flex-direction: column; gap: 20px">
-              <p style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: #4A5573"><span
-                  style="width: 8px; height: 8px; border-radius: 50%; background: #4CB200; flex: none"></span>Propiedad
-              </p>
-              <h3 style="font-size: 26px; line-height: 1.2">Construimos a tu medida</h3>
-              <p style="font-size: 16px; line-height: 1.6; color: #3D4866; max-width: 340px">Nada de soluciones
-                genéricas: lo que hacemos se conecta con tus sistemas y con la forma en que tu equipo ya trabaja.</p>
-            </div>
-            <div class="feat-cell" style="padding: 48px 40px; display: flex; flex-direction: column; gap: 20px">
-              <p style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: #4A5573"><span
-                  style="width: 8px; height: 8px; border-radius: 50%; background: #4CB200; flex: none"></span>Alcance
-              </p>
-              <h3 style="font-size: 26px; line-height: 1.2">Crecemos contigo</h3>
-              <p style="font-size: 16px; line-height: 1.6; color: #3D4866; max-width: 340px">Empiezas con un proceso y,
-                cuando ves resultados, lo llevas al resto de la empresa. Lo que construimos en un área sirve en las
-                demás.</p>
-            </div>
-          </div>
-          <div class="feat-bot">
-            <div class="feat-cell" style="padding: 40px; display: flex; flex-direction: column; gap: 14px">
-              <p class="disp" style="font-size: 56px; line-height: 1; letter-spacing: -0.03em"><span
-                  data-to="40">40</span><span style="color: #4CB200">+</span></p>
-              <p style="font-size: 15px; line-height: 1.4; color: #3D4866">procesos automatizados al mes</p>
-            </div>
-            <div class="feat-cell" style="padding: 40px; display: flex; flex-direction: column; gap: 14px">
-              <p class="disp" style="font-size: 56px; line-height: 1; letter-spacing: -0.03em"><span
-                  data-to="80">80</span><span style="color: #4CB200">%</span></p>
-              <p style="font-size: 15px; line-height: 1.4; color: #3D4866">de tareas resueltas sin intervención manual
-              </p>
-            </div>
-            <div class="feat-cell" style="padding: 40px; display: flex; flex-direction: column; gap: 14px">
-              <p class="disp" style="font-size: 56px; line-height: 1; letter-spacing: -0.03em"><span
-                  data-to="35">35</span><span style="color: #4CB200">%</span></p>
-              <p style="font-size: 15px; line-height: 1.4; color: #3D4866">de reducción de costos operativos</p>
-            </div>
-            <div class="feat-cell" style="padding: 40px; display: flex; flex-direction: column; gap: 14px">
-              <p class="disp" style="font-size: 56px; line-height: 1; letter-spacing: -0.03em"><span
-                  data-to="3">3</span><span style="color: #4CB200">x</span></p>
-              <p style="font-size: 15px; line-height: 1.4; color: #3D4866">más capacidad sin sumar personal</p>
-            </div>
-          </div>
+    <!-- ============ TECNOLOGÍAS ============ -->
+    <section data-no-rv aria-label="En qué nos enfocamos" class="tech-sec" style="
+          background: #f5f6f8;
+          padding: 72px 0;
+          display: flex;
+          align-items: center;
+          overflow: hidden;
+        ">
+      <div class="tech-viewport" style="flex: 1; min-width: 0; overflow: hidden">
+        <div class="tech-track" style="display: flex; width: max-content">
+          <ul class="tech-list" style="
+                list-style: none;
+                margin: 0;
+                padding: 0 28px;
+                display: flex;
+                align-items: center;
+                gap: 56px;
+                flex: none;
+              ">
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Optimizar procesos</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Reducir costos operativos</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Centralizar la información</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Automatizar tareas repetitivas</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Reducir errores operativos</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Aumentar la rentabilidad del negocio</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Medir el rendimiento comercial</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Tomar decisiones basadas en datos</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+          </ul>
+          <ul class="tech-list" aria-hidden="true" style="
+                list-style: none;
+                margin: 0;
+                padding: 0 28px;
+                display: flex;
+                align-items: center;
+                gap: 56px;
+                flex: none;
+              ">
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Optimizar procesos</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Reducir costos operativos</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Centralizar la información</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Automatizar tareas repetitivas</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Reducir errores operativos</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Aumentar la rentabilidad del negocio</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Medir el rendimiento comercial</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+            <li class="tech-item" style="
+                  display: flex;
+                  align-items: center;
+                  gap: 56px;
+                  flex: none;
+                ">
+              <span class="disp tech-name" style="
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #4a5573;
+                    white-space: nowrap;
+                    letter-spacing: -0.01em;
+                  ">Tomar decisiones basadas en datos</span><span aria-hidden="true" style="
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background: #afbfe3;
+                    flex: none;
+                  "></span>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
     <!-- ============ CASOS ============ -->
-    <section id="casos" style="background: #F5F6F8; color: #1B2645; padding: 0 0 128px; overflow: hidden">
+    <section id="casos" style="
+          background: #f5f6f8;
+          color: #1b2645;
+          padding: 0 0 128px;
+          overflow: hidden;
+        ">
       <div class="px-hero" style="padding-top: 160px">
-        <div class="wrap px-head"
-          style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px; position: relative; z-index: 2">
-          <div style="display: flex; flex-direction: column; gap: 24px; max-width: 720px">
-            <h2 class="big" style="font-size: 84px; line-height: 0.98; letter-spacing: -0.035em">Proyectos que ya están
-              dando resultados</h2>
-            <p style="font-size: 18px; line-height: 1.6; color: #3D4866">Cuatro negocios que hoy trabajan distinto: un
-              almacén que cuenta su stock con IA en segundos, un fotógrafo que cobra antes de entregar, un taller de
-              reparaciones donde el cliente sigue su equipo por QR y un restaurante donde ningún pedido se pierde camino
-              a la cocina. En todos empezamos igual: entendiendo antes de construir.</p>
-          </div>
-          <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
-            <span
-              style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; padding: 8px 14px; border-radius: 999px; background: #fff; border: 1px solid #D5DCEB"><span
-                style="width: 8px; height: 8px; border-radius: 50%; background: #4CB200"></span>Todos 100% adaptables a
-              móvil</span>
-            <a href="casos-de-exito.html" class="link" style="font-size: 16px">Ver todos los casos de éxito</a>
+        <div class="wrap px-head" style="
+              display: flex;
+              flex-wrap: wrap;
+              justify-content: space-between;
+              align-items: flex-end;
+              gap: 32px;
+              position: relative;
+              z-index: 2;
+            ">
+          <div style="
+                display: flex;
+                flex-direction: column;
+                gap: 24px;
+                max-width: 720px;
+              ">
+            <h2 class="big" style="
+                  font-size: 84px;
+                  line-height: 0.98;
+                  letter-spacing: -0.035em;
+                ">
+              Proyectos que ya están dando resultados
+            </h2>
+            <p style="font-size: 18px; line-height: 1.6; color: #3d4866">
+              Empresas que hoy operan con más control y menos tareas manuales.
+            </p>
+            <a href="pages/nuestros-clientes.html" class="btn btn-ghost px-cta"
+              style="align-self: flex-start; margin-top: 8px"><span class="ib-dot" aria-hidden="true"></span><span
+                class="ib-t">Ver todos nuestros clientes</span><span class="ib-h" aria-hidden="true">Ver todos nuestros
+                clientes
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg></span></a>
           </div>
         </div>
         <div class="px-stage" style="margin: 72px 0 0; position: relative; z-index: 1">
           <div class="px-tilt px-big">
-            <div class="px-row"><a href="casos-de-exito.html#caso-p1" class="px-fig px-link"
-                style="flex: none; display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: #1B2645"><span
-                  class="px-box" aria-hidden="true" style="display: block; background: #DCE3F1"><img
-                    src="assets/img/casos/conteo-con-ia.png" alt=""
-                    style="width: 100%; height: 100%; object-fit: cover; display: block"></span><span class="disp"
-                  style="font-size: 24px; display: flex; align-items: center; gap: 14px">Conteo de objetos con IA<span
-                    class="proj-arrow" style="color: #4A5573; display: flex"><svg width="28" height="10"
-                      viewBox="0 0 28 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <div class="px-row">
+              <a href="pages/nuestros-clientes.html#caso-p1" class="px-fig px-link" style="
+                    flex: none;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 16px;
+                    text-decoration: none;
+                    color: #1b2645;
+                  "><span class="px-box" aria-hidden="true" style="
+                      display: block;
+                      position: relative;
+                      background: #dce3f1;
+                    "><span class="px-logo px-logo--yoz" aria-hidden="true"><img src="assets/img/clientes/yoz-gas.png"
+                      alt="Yoz Gas" /></span><img src="assets/img/proyectos/conteo-gas.jpg" alt="" style="
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        display: block;
+                      " /></span><span class="disp" style="
+                      font-size: 24px;
+                      display: flex;
+                      align-items: center;
+                      gap: 14px;
+                    ">Conteo de objetos con IA<span class="proj-arrow" style="color: #4a5573; display: flex"><svg
+                      width="28" height="10" viewBox="0 0 28 10" fill="none" stroke="currentColor" stroke-width="1.4"
+                      aria-hidden="true">
                       <path d="M0 5h26M22 1l4 4-4 4" />
-                    </svg></span></span></a><a href="casos-de-exito.html#caso-p2" class="px-fig px-link"
-                style="flex: none; display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: #1B2645"><span
-                  class="px-box" aria-hidden="true" style="display: block; background: #DCE3F1"><img
-                    src="assets/img/casos/venta-de-fotos.png" alt=""
-                    style="width: 100%; height: 100%; object-fit: cover; display: block"></span><span class="disp"
-                  style="font-size: 24px; display: flex; align-items: center; gap: 14px">Venta segura de fotos<span
-                    class="proj-arrow" style="color: #4A5573; display: flex"><svg width="28" height="10"
-                      viewBox="0 0 28 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                    </svg></span></span></a><a href="pages/nuestros-clientes.html#caso-p2" class="px-fig px-link" style="
+                    flex: none;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 16px;
+                    text-decoration: none;
+                    color: #1b2645;
+                  "><span class="px-box" aria-hidden="true" style="
+                      display: block;
+                      position: relative;
+                      background: #dce3f1;
+                    "><span class="px-logo px-logo--wc" aria-hidden="true"><img
+                      src="assets/img/clientes/wc-produccion-digital.png" alt="WC Producción Digital" /></span><img
+                    src="assets/img/proyectos/venta-fotos.jpg" alt="" style="
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        display: block;
+                      " /></span><span class="disp" style="
+                      font-size: 24px;
+                      display: flex;
+                      align-items: center;
+                      gap: 14px;
+                    ">Venta segura de fotos<span class="proj-arrow" style="color: #4a5573; display: flex"><svg
+                      width="28" height="10" viewBox="0 0 28 10" fill="none" stroke="currentColor" stroke-width="1.4"
+                      aria-hidden="true">
                       <path d="M0 5h26M22 1l4 4-4 4" />
-                    </svg></span></span></a></div>
-            <div class="px-row"><a href="casos-de-exito.html#caso-p3" class="px-fig px-link"
-                style="flex: none; display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: #1B2645"><span
-                  class="px-box" aria-hidden="true" style="display: block; background: #DCE3F1"><img
-                    src="assets/img/casos/reparaciones.png" alt=""
-                    style="width: 100%; height: 100%; object-fit: cover; display: block"></span><span class="disp"
-                  style="font-size: 24px; display: flex; align-items: center; gap: 14px">Reparaciones bajo control<span
-                    class="proj-arrow" style="color: #4A5573; display: flex"><svg width="28" height="10"
-                      viewBox="0 0 28 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                    </svg></span></span></a>
+            </div>
+            <div class="px-row">
+              <a href="pages/nuestros-clientes.html#caso-p3" class="px-fig px-link" style="
+                    flex: none;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 16px;
+                    text-decoration: none;
+                    color: #1b2645;
+                  "><span class="px-box" aria-hidden="true" style="
+                      display: block;
+                      position: relative;
+                      background: #dce3f1;
+                    "><span class="px-logo px-logo--ecompu" aria-hidden="true"><img
+                      src="assets/img/clientes/ecompu.png" alt="Ecompu" /></span><img
+                    src="assets/img/proyectos/taller-reparaciones.jpg" alt="" style="
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        display: block;
+                      " /></span><span class="disp" style="
+                      font-size: 24px;
+                      display: flex;
+                      align-items: center;
+                      gap: 14px;
+                    ">Reparaciones bajo control<span class="proj-arrow" style="color: #4a5573; display: flex"><svg
+                      width="28" height="10" viewBox="0 0 28 10" fill="none" stroke="currentColor" stroke-width="1.4"
+                      aria-hidden="true">
                       <path d="M0 5h26M22 1l4 4-4 4" />
-                    </svg></span></span></a><a href="casos-de-exito.html#caso-p4" class="px-fig px-link"
-                style="flex: none; display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: #1B2645"><span
-                  class="px-box" aria-hidden="true" style="display: block; background: #DCE3F1"><img
-                    src="assets/img/casos/restaurantes.png" alt=""
-                    style="width: 100%; height: 100%; object-fit: cover; display: block"></span><span class="disp"
-                  style="font-size: 24px; display: flex; align-items: center; gap: 14px">Control de mesas para
-                  restaurantes<span class="proj-arrow" style="color: #4A5573; display: flex"><svg width="28" height="10"
-                      viewBox="0 0 28 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                    </svg></span></span></a><a href="pages/nuestros-clientes.html#caso-p4" class="px-fig px-link" style="
+                    flex: none;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 16px;
+                    text-decoration: none;
+                    color: #1b2645;
+                  "><span class="px-box" aria-hidden="true" style="
+                      display: block;
+                      position: relative;
+                      background: #dce3f1;
+                    "><span class="px-logo px-logo--panchito" aria-hidden="true"><img
+                      src="assets/img/clientes/panchito-falcon.png" alt="Recreo Turístico Panchito Falcón" /></span><img
+                    src="assets/img/proyectos/restaurante-pedidos.jpg" alt="" style="
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        display: block;
+                      " /></span><span class="disp" style="
+                      font-size: 24px;
+                      display: flex;
+                      align-items: center;
+                      gap: 14px;
+                    ">Control de mesas para restaurantes<span class="proj-arrow"
+                    style="color: #4a5573; display: flex"><svg width="28" height="10" viewBox="0 0 28 10" fill="none"
+                      stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                       <path d="M0 5h26M22 1l4 4-4 4" />
-                    </svg></span></span></a></div>
+                    </svg></span></span></a>
+            </div>
           </div>
         </div>
+      </div>
+      <div class="px-dots" role="tablist" aria-label="Proyectos">
+        <button type="button" aria-label="Proyecto 1"></button><button type="button"
+          aria-label="Proyecto 2"></button><button type="button" aria-label="Proyecto 3"></button><button type="button"
+          aria-label="Proyecto 4"></button>
       </div>
     </section>
 
     <!-- ============ OFERTA GRATUITA ============ -->
     <section style="padding: 128px 0">
       <div class="wrap">
-        <div
-          style="background: #fff; border-radius: 32px; padding: 72px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
-          <div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 24px">
-            <p style="font-size: 15px; color: #3D8F00; font-weight: 600">Diagnóstico sin costo</p>
-            <h2 class="big" style="font-size: 52px; line-height: 1.04">¿Cuánto tiempo dedica tu equipo a tareas que
-              podrían automatizarse?</h2>
+        <div class="diag-card" style="
+              background: #fff;
+              border-radius: 32px;
+              padding: 72px;
+              display: flex;
+              flex-direction: column;
+              align-items: flex-start;
+              gap: 28px;
+            ">
+          <div style="
+                display: flex;
+                flex-direction: column;
+                gap: 24px;
+                max-width: 760px;
+              ">
+            <p style="font-size: 15px; color: #3d8f00; font-weight: 600">
+              Diagnóstico sin costo
+            </p>
+            <h2 class="big" style="font-size: 52px; line-height: 1.04">
+              ¿Cuánto tiempo dedica tu equipo a tareas que podrían
+              automatizarse?
+            </h2>
           </div>
-          <div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 28px">
-            <p style="font-size: 18px; line-height: 1.6; color: #3D4866">Analizamos contigo uno de tus procesos y te
-              entregamos un informe con las oportunidades de automatización, el ahorro estimado en horas y costos, y una
-              hoja de ruta para implementarlas. Así inicia cada proyecto en Rextri: entendiendo primero.</p>
-            <div><a href="contacto.html" class="btn btn-leaf"><span class="ib-dot" aria-hidden="true"></span><span
-                  class="ib-t">Conversemos</span><span class="ib-h" aria-hidden="true">Conversemos <svg width="16"
-                    height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <div style="
+                display: flex;
+                flex-direction: column;
+                gap: 28px;
+                max-width: 620px;
+              ">
+            <p style="font-size: 18px; line-height: 1.6; color: #3d4866">
+              Revisamos tus procesos y te entregamos un informe con lo que se
+              puede optimizar y cómo lo implementamos.
+            </p>
+            <div>
+              <a href="pages/contacto.html" class="btn btn-leaf"><span class="ib-dot" aria-hidden="true"></span><span
+                  class="ib-t">Conversemos</span><span class="ib-h" aria-hidden="true">Conversemos
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                     <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
                       stroke-linejoin="round" />
-                  </svg></span></a></div>
+                  </svg></span></a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ============ TESTIMONIO ============ -->
-    <section class="dark" style="background: #1B2645; color: #fff; padding: 128px 0">
-      <div class="wrap" style="display: flex; flex-direction: column; gap: 40px; max-width: 1040px">
+    <section class="dark" style="background: #1b2645; color: #fff; padding: 128px 0">
+      <div class="wrap" style="
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            max-width: 1040px;
+          ">
         <svg width="56" height="44" viewBox="0 0 56 44" fill="#AFBFE3" aria-hidden="true">
           <path
             d="M0 44V26C0 11 8 2 22 0l3 6C16 9 12 14 12 22h10v22zM31 44V26C31 11 39 2 53 0l3 6c-9 3-13 8-13 16h10v22z" />
         </svg>
         <div class="tcar">
+          <svg class="q-close" viewBox="0 0 56 44" fill="#AFBFE3" aria-hidden="true">
+            <path transform="rotate(180 28 22)"
+              d="M0 44V26C0 11 8 2 22 0l3 6C16 9 12 14 12 22h10v22zM31 44V26C31 11 39 2 53 0l3 6c-9 3-13 8-13 16h10v22z" />
+          </svg>
           <div class="tcar-track">
             <div class="tcar-slide">
-              <blockquote class="disp" style="margin: 0; font-size: 34px; line-height: 1.25; letter-spacing: -0.015em">
-                Antes la recepción de equipos era un poco desordenada. Hoy tenemos mucho más control, tanto en la
-                recepción como en todo el servicio.</blockquote>
-              <div
-                style="display: flex; gap: 16px; align-items: center; border-top: 1px solid #34426B; padding-top: 32px">
-                <img src="assets/img/testimonios/guillermo-diaz.svg" alt=""
-                  style="width: 56px; height: 56px; border-radius: 50%; display: block; flex: none">
+              <blockquote class="disp" style="
+                    margin: 0;
+                    font-size: 34px;
+                    line-height: 1.25;
+                    letter-spacing: -0.015em;
+                  ">
+                Antes la recepción de equipos era un poco desordenada. Hoy
+                tenemos mucho más control, tanto en la recepción como en todo
+                el servicio.
+              </blockquote>
+              <div style="
+                    display: flex;
+                    gap: 16px;
+                    align-items: center;
+                    border-top: 1px solid #34426b;
+                    padding-top: 32px;
+                  ">
+                <img src="assets/img/testimonios/guillermo-diaz.svg" alt="" style="
+                      width: 56px;
+                      height: 56px;
+                      border-radius: 50%;
+                      display: block;
+                      flex: none;
+                    " />
                 <div style="display: flex; flex-direction: column; gap: 2px">
-                  <p style="font-size: 17px; font-weight: 600">Guillermo Díaz</p>
-                  <p style="font-size: 15px; color: #AFBFE3">Gerente general, Ecompu</p>
+                  <p style="font-size: 17px; font-weight: 600">
+                    Guillermo Díaz
+                  </p>
+                  <p style="font-size: 15px; color: #afbfe3">
+                    Gerente general, Ecompu
+                  </p>
                 </div>
               </div>
             </div>
             <div class="tcar-slide is-off">
-              <blockquote class="disp" style="margin: 0; font-size: 34px; line-height: 1.25; letter-spacing: -0.015em">
-                Teníamos tantos equipos abandonados que ni el cliente ni nosotros sabíamos cuál era el suyo. Hoy todo
-                está rotulado y ordenado, el personal sabe de quién es cada equipo y cuánto cobrar.</blockquote>
-              <div
-                style="display: flex; gap: 16px; align-items: center; border-top: 1px solid #34426B; padding-top: 32px">
-                <img src="assets/img/testimonios/julio-collantes.svg" alt=""
-                  style="width: 56px; height: 56px; border-radius: 50%; display: block; flex: none">
+              <blockquote class="disp" style="
+                    margin: 0;
+                    font-size: 34px;
+                    line-height: 1.25;
+                    letter-spacing: -0.015em;
+                  ">
+                Teníamos tantos equipos abandonados que ni el cliente ni
+                nosotros sabíamos cuál era el suyo. Hoy todo está rotulado y
+                ordenado, el personal sabe de quién es cada equipo y cuánto
+                cobrar.
+              </blockquote>
+              <div style="
+                    display: flex;
+                    gap: 16px;
+                    align-items: center;
+                    border-top: 1px solid #34426b;
+                    padding-top: 32px;
+                  ">
+                <img src="assets/img/testimonios/julio-collantes.svg" alt="" style="
+                      width: 56px;
+                      height: 56px;
+                      border-radius: 50%;
+                      display: block;
+                      flex: none;
+                    " />
                 <div style="display: flex; flex-direction: column; gap: 2px">
-                  <p style="font-size: 17px; font-weight: 600">Julio Collantes</p>
-                  <p style="font-size: 15px; color: #AFBFE3">Gerente, Tingo Móvil</p>
+                  <p style="font-size: 17px; font-weight: 600">
+                    Julio Collantes
+                  </p>
+                  <p style="font-size: 15px; color: #afbfe3">
+                    Gerente, Tingo Móvil
+                  </p>
                 </div>
               </div>
             </div>
             <div class="tcar-slide is-off">
-              <blockquote class="disp" style="margin: 0; font-size: 34px; line-height: 1.25; letter-spacing: -0.015em">
-                Era muy tedioso mandarle capturas a cada cliente desde mi computadora para que viera lo que iba a
-                adquirir. Ahora a cada cliente le llegan sus fotos de inmediato y elige a su criterio.</blockquote>
-              <div
-                style="display: flex; gap: 16px; align-items: center; border-top: 1px solid #34426B; padding-top: 32px">
-                <img src="assets/img/testimonios/wilmer-caldas.svg" alt=""
-                  style="width: 56px; height: 56px; border-radius: 50%; display: block; flex: none">
+              <blockquote class="disp" style="
+                    margin: 0;
+                    font-size: 34px;
+                    line-height: 1.25;
+                    letter-spacing: -0.015em;
+                  ">
+                Era muy tedioso mandarle capturas a cada cliente desde mi
+                computadora para que viera lo que iba a adquirir. Ahora a cada
+                cliente le llegan sus fotos de inmediato y elige a su
+                criterio.
+              </blockquote>
+              <div style="
+                    display: flex;
+                    gap: 16px;
+                    align-items: center;
+                    border-top: 1px solid #34426b;
+                    padding-top: 32px;
+                  ">
+                <img src="assets/img/testimonios/wilmer-caldas.svg" alt="" style="
+                      width: 56px;
+                      height: 56px;
+                      border-radius: 50%;
+                      display: block;
+                      flex: none;
+                    " />
                 <div style="display: flex; flex-direction: column; gap: 2px">
-                  <p style="font-size: 17px; font-weight: 600">Wilmer Caldas</p>
-                  <p style="font-size: 15px; color: #AFBFE3">Gerente, WC Producción Digital</p>
+                  <p style="font-size: 17px; font-weight: 600">
+                    Wilmer Caldas
+                  </p>
+                  <p style="font-size: 15px; color: #afbfe3">
+                    Gerente, WC Producción Digital
+                  </p>
                 </div>
               </div>
             </div>
             <div class="tcar-slide is-off">
-              <blockquote class="disp" style="margin: 0; font-size: 34px; line-height: 1.25; letter-spacing: -0.015em">
-                En hora punta se nos perdían pedidos entre la mesa y la cocina. Ahora cada pedido llega directo a cocina
-                y el cierre del día está listo sin sumar a mano.</blockquote>
-              <div
-                style="display: flex; gap: 16px; align-items: center; border-top: 1px solid #34426B; padding-top: 32px">
-                <img src="assets/img/testimonios/diego-falcon.svg" alt=""
-                  style="width: 56px; height: 56px; border-radius: 50%; display: block; flex: none">
+              <blockquote class="disp" style="
+                    margin: 0;
+                    font-size: 34px;
+                    line-height: 1.25;
+                    letter-spacing: -0.015em;
+                  ">
+                En hora punta se nos perdían pedidos entre la mesa y la
+                cocina. Ahora cada pedido llega directo a cocina y el cierre
+                del día está listo sin sumar a mano.
+              </blockquote>
+              <div style="
+                    display: flex;
+                    gap: 16px;
+                    align-items: center;
+                    border-top: 1px solid #34426b;
+                    padding-top: 32px;
+                  ">
+                <img src="assets/img/testimonios/diego-falcon.svg" alt="" style="
+                      width: 56px;
+                      height: 56px;
+                      border-radius: 50%;
+                      display: block;
+                      flex: none;
+                    " />
                 <div style="display: flex; flex-direction: column; gap: 2px">
-                  <p style="font-size: 17px; font-weight: 600">Diego Falcón</p>
-                  <p style="font-size: 15px; color: #AFBFE3">Gerente, Recreo Turístico Panchito Falcón</p>
+                  <p style="font-size: 17px; font-weight: 600">
+                    Diego Falcón
+                  </p>
+                  <p style="font-size: 15px; color: #afbfe3">
+                    Gerente, Recreo Turístico Panchito Falcón
+                  </p>
                 </div>
               </div>
             </div>
           </div>
-          <div class="tcar-nav"><button type="button" class="tcar-prev" aria-label="Testimonio anterior"><svg width="14"
-                height="12" viewBox="0 0 14 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <div class="tcar-nav">
+            <button type="button" class="tcar-prev" aria-label="Testimonio anterior">
+              <svg width="14" height="12" viewBox="0 0 14 12" fill="none" stroke="currentColor" stroke-width="1.4"
+                aria-hidden="true">
                 <path d="M14 6H1M6 1L1 6l5 5" />
               </svg></button><span class="tcar-dot"></span><span class="tcar-dot"></span><span
               class="tcar-dot"></span><span class="tcar-dot"></span><button type="button" class="tcar-next"
-              aria-label="Siguiente testimonio"><svg width="14" height="12" viewBox="0 0 14 12" fill="none"
-                stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+              aria-label="Siguiente testimonio">
+              <svg width="14" height="12" viewBox="0 0 14 12" fill="none" stroke="currentColor" stroke-width="1.4"
+                aria-hidden="true">
                 <path d="M0 6h13M8 1l5 5-5 5" />
-              </svg></button></div>
+              </svg>
+            </button>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ============ PROCESO ============ -->
-    <section id="proceso" data-no-rv class="st-sec" style="background: #fff; height: 520vh; position: relative">
-      <div class="st-sticky"
-        style="position: sticky; top: 0; height: 100vh; min-height: 620px; display: flex; flex-direction: column; justify-content: flex-start; padding: 72px 0 48px; gap: 24px; box-sizing: border-box; overflow: hidden">
-        <div class="wrap"
-          style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; position: relative; z-index: 3">
-          <h2 class="big" style="font-size: 60px; line-height: 1.15; padding-bottom: 4px">Cómo trabajamos</h2>
-          <a href="como-trabajamos.html" class="link" style="font-size: 16px">Conoce nuestro proceso</a>
-        </div>
-        <div class="wrap st-grid" style="flex: 1; min-height: 0">
-          <div class="st-stage">
-            <div style="position: relative; width: 100%; aspect-ratio: 440 / 600">
-              <div class="st-pose"
-                style="position: absolute; inset: 0; transform-origin: 36% 100%; will-change: transform, opacity; opacity: 1">
-                <img class="st-fr" src="assets/img/proceso/diagnostico-1.png"
-                  alt="El programador toma apuntes, levanta la mirada y empuja el texto"
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 1"><img
-                  class="st-fr" src="assets/img/proceso/diagnostico-2.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/diagnostico-3.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/diagnostico-4.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/diagnostico-5.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/diagnostico-6.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0">
-              </div>
-              <div class="st-pose"
-                style="position: absolute; inset: 0; transform-origin: 36% 100%; will-change: transform, opacity; opacity: 0">
-                <img class="st-fr" src="assets/img/proceso/propuesta-1.png"
-                  alt="El programador revisa su libreta y presenta la propuesta con resultados"
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 1"><img
-                  class="st-fr" src="assets/img/proceso/propuesta-2.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/propuesta-3.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/propuesta-4.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/propuesta-5.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/propuesta-6.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0">
-              </div>
-              <div class="st-pose"
-                style="position: absolute; inset: 0; transform-origin: 50% 100%; will-change: transform, opacity; opacity: 0">
-                <img class="st-fr" src="assets/img/proceso/construccion-1.png"
-                  alt="El programador trabaja en su laptop, levanta la mirada y aprueba con el pulgar arriba"
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 1"><img
-                  class="st-fr" src="assets/img/proceso/construccion-2.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/construccion-3.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/construccion-4.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/construccion-5.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/construccion-6.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0">
-              </div>
-              <div class="st-pose"
-                style="position: absolute; inset: 0; transform-origin: 50% 100%; will-change: transform, opacity; opacity: 0">
-                <img class="st-fr" src="assets/img/proceso/acompanamiento-1.png"
-                  alt="El programador y el cliente se dan la mano, se abrazan y celebran con el puño en alto"
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 1"><img
-                  class="st-fr" src="assets/img/proceso/acompanamiento-2.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/acompanamiento-3.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/acompanamiento-4.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/acompanamiento-5.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0"><img
-                  class="st-fr" src="assets/img/proceso/acompanamiento-6.png" alt=""
-                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; display: block; opacity: 0">
-              </div>
-            </div>
-          </div>
-          <div class="st-text" style="position: relative; min-height: 300px">
-            <div data-step="0" class="st-step" style="opacity: 1">
-              <h3 class="disp st-title">Diagnóstico</h3>
-              <p class="st-desc">Escuchamos a tu equipo y mapeamos el proceso tal como funciona hoy, no como dice el
-                manual. Detectamos dónde se pierde el tiempo y qué conviene automatizar.</p>
-            </div>
-            <div data-step="1" class="st-step" style="opacity: 0">
-              <h3 class="disp st-title">Propuesta</h3>
-              <p class="st-desc">Antes de escribir una línea de código, te mostramos la solución, el plazo y el ahorro
-                esperado. Decides con información clara.</p>
-            </div>
-            <div data-step="2" class="st-step" style="opacity: 0">
-              <h3 class="disp st-title">Construcción</h3>
-              <p class="st-desc">Construimos en etapas cortas. Cada semana ves algo funcionando, no una promesa.</p>
-            </div>
-            <div data-step="3" class="st-step" style="opacity: 0">
-              <h3 class="disp st-title">Acompañamiento</h3>
-              <p class="st-desc">Nos quedamos contigo: monitoreamos, damos soporte y mejoramos la solución mientras tu
-                empresa crece.</p>
-            </div>
+    <section id="proceso" data-no-rv class="tl-sec">
+      <div class="tl-sticky">
+        <div class="wrap" style="
+              display: flex;
+              flex-wrap: wrap;
+              justify-content: space-between;
+              align-items: flex-end;
+              gap: 24px;
+              position: relative;
+              z-index: 3;
+            ">
+          <div style="display: flex; flex-direction: column; gap: 20px">
+            <h2 class="big" style="font-size: 60px; line-height: 1.15; padding-bottom: 4px">
+              Cómo trabajamos
+            </h2>
+            <p class="tl-sub" style="
+                  font-size: 18px;
+                  line-height: 1.6;
+                  color: #3d4866;
+                  max-width: 720px;
+                ">
+              Cuatro etapas claras, del primer diagnóstico al soporte
+              continuo.
+            </p>
           </div>
         </div>
-        <div class="wrap st-stepper" aria-hidden="true">
-          <div class="sp-track">
-            <div class="sp-line">
-              <div class="st-fill"></div>
+        <div class="wrap tl-wrap">
+          <div class="tl-track">
+            <svg class="tl-line" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
+              <path class="tl-base"
+                d="M0 50 L60 50 C125 50 140 26 200 26 C260 26 275 50 340 50 C405 50 420 74 480 74 C540 74 555 50 620 50 C685 50 700 26 760 26 C820 26 835 50 900 50 L1000 50" />
+              <path class="tl-prog"
+                d="M0 50 L60 50 C125 50 140 26 200 26 C260 26 275 50 340 50 C405 50 420 74 480 74 C540 74 555 50 620 50 C685 50 700 26 760 26 C820 26 835 50 900 50 L1000 50" />
+            </svg>
+            <div class="tl-vline" aria-hidden="true">
+              <span class="tl-vfill"></span>
             </div>
-            <div class="sp-node on cur" style="left: 0.0%"><span class="sp-dot">1</span><span
-                class="sp-lbl">Diagnóstico</span></div>
-            <div class="sp-node" style="left: 33.3333%"><span class="sp-dot">2</span><span
-                class="sp-lbl">Propuesta</span></div>
-            <div class="sp-node" style="left: 66.6667%"><span class="sp-dot">3</span><span
-                class="sp-lbl">Construcción</span></div>
-            <div class="sp-node" style="left: 100.0%"><span class="sp-dot">4</span><span
-                class="sp-lbl">Acompañamiento</span></div>
+            <ol class="tl-list">
+              <li class="tl-item tl-up" data-tl="0" style="--x: 6%">
+                <span class="tl-node" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none"
+                    stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="m20 20-3.5-3.5" />
+                  </svg></span><span class="tl-stub" aria-hidden="true"></span>
+                <div class="tl-card">
+                  <p class="tl-step">Paso 01</p>
+                  <h3 class="disp tl-title">Diagnóstico</h3>
+                  <p class="tl-desc">
+                    Mapeamos tu proceso tal como funciona hoy y detectamos
+                    dónde se pierde el tiempo.
+                  </p>
+                </div>
+              </li>
+              <li class="tl-item tl-down" data-tl="1" style="--x: 34%">
+                <span class="tl-node" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none"
+                    stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
+                    <path d="M14 3v5h5M9 13h6M9 17h4" />
+                  </svg></span><span class="tl-stub" aria-hidden="true"></span>
+                <div class="tl-card">
+                  <p class="tl-step">Paso 02</p>
+                  <h3 class="disp tl-title">Propuesta</h3>
+                  <p class="tl-desc">
+                    Antes de iniciar el desarrollo, presentamos la solución,
+                    los plazos y el ahorro estimado.
+                  </p>
+                </div>
+              </li>
+              <li class="tl-item tl-up" data-tl="2" style="--x: 62%">
+                <span class="tl-node" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none"
+                    stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m8 8-5 4 5 4M16 8l5 4-5 4M13.5 5l-3 14" />
+                  </svg></span><span class="tl-stub" aria-hidden="true"></span>
+                <div class="tl-card">
+                  <p class="tl-step">Paso 03</p>
+                  <h3 class="disp tl-title">Construcción</h3>
+                  <p class="tl-desc">
+                    Desarrollamos en ciclos cortos, con avances funcionales
+                    cada semana.
+                  </p>
+                </div>
+              </li>
+              <li class="tl-item tl-down" data-tl="3" style="--x: 90%">
+                <span class="tl-node" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none"
+                    stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg></span><span class="tl-stub" aria-hidden="true"></span>
+                <div class="tl-card">
+                  <p class="tl-step">Paso 04</p>
+                  <h3 class="disp tl-title">Acompañamiento</h3>
+                  <p class="tl-desc">
+                    Monitoreamos, brindamos soporte y mejoramos la solución a
+                    medida que tu empresa crece.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="tl-end">
+            <a href="pages/contacto.html" class="btn btn-ghost tl-cta"><span class="ib-dot"
+                aria-hidden="true"></span><span class="ib-t">Trabaja con nosotros</span><span class="ib-h"
+                aria-hidden="true">Trabaja con nosotros
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg></span></a>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ============ AGENDA / CONTACTO ============ -->
-    <section id="contacto" style="padding: 128px 0; overflow: hidden">
+    <section id="blog" style="padding: 128px 0">
+      <div class="wrap" style="display: flex; flex-direction: column; gap: 40px">
+        <div style="
+              display: flex;
+              flex-direction: column;
+              align-items: flex-start;
+              gap: 28px;
+            ">
+          <h2 class="big" style="font-size: 60px; line-height: 1.02">
+            Casos de éxito
+          </h2>
+          <p style="
+                font-size: 18px;
+                line-height: 1.6;
+                color: #3d4866;
+                max-width: 640px;
+                margin-top: -8px;
+              ">
+            Experiencias reales con nuestros clientes: el problema, la
+            solución y los resultados.
+          </p>
+        </div>
+
+        <div>
+          <div class="two snap-track" style="gap: 56px 32px">
+            <a href="blog/blog-venta-segura-de-fotos.html" class="post" style="
+                  text-decoration: none;
+                  color: #1b2645;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 18px;
+                ">
+              <div style="
+                    aspect-ratio: 16 / 10;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    background: #dce3f1;
+                  ">
+                <img src="assets/img/cover-venta-segura-de-fotos.jpg" alt="" loading="lazy" style="
+                      width: 100%;
+                      height: 100%;
+                      object-fit: cover;
+                      display: block;
+                    " />
+              </div>
+              <p style="font-size: 14px; color: #4a5573">
+                <span style="color: #3d8f00; font-weight: 600">Desarrollo a medida</span>
+                26 de diciembre de 2026
+              </p>
+              <h3 style="font-size: 24px; line-height: 1.2">
+                Cómo un estudio fotográfico automatizó la venta y entrega de
+                sus fotos
+              </h3>
+            </a>
+            <a href="blog/blog-control-de-inventario-con-ia-red-service.html" class="post" style="
+                  text-decoration: none;
+                  color: #1b2645;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 18px;
+                ">
+              <div style="
+                    aspect-ratio: 16 / 10;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    background: #dce3f1;
+                  ">
+                <img src="assets/img/cover-control-de-inventario-con-ia-red-service.jpg" alt="" loading="lazy" style="
+                      width: 100%;
+                      height: 100%;
+                      object-fit: cover;
+                      display: block;
+                    " />
+              </div>
+              <p style="font-size: 14px; color: #4a5573">
+                <span style="color: #3d8f00; font-weight: 600">Inteligencia artificial</span>
+                15 de diciembre de 2026
+              </p>
+              <h3 style="font-size: 24px; line-height: 1.2">
+                Cómo Red Service cuenta su stock de balones de gas con una
+                cámara e IA
+              </h3>
+            </a>
+            <a href="blog/blog-software-para-talleres-de-reparacion.html" class="post" style="
+                  text-decoration: none;
+                  color: #1b2645;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 18px;
+                ">
+              <div style="
+                    aspect-ratio: 16 / 10;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    background: #dce3f1;
+                  ">
+                <img src="assets/img/cover-software-para-talleres-de-reparacion.jpg" alt="" loading="lazy" style="
+                      width: 100%;
+                      height: 100%;
+                      object-fit: cover;
+                      display: block;
+                    " />
+              </div>
+              <p style="font-size: 14px; color: #4a5573">
+                <span style="color: #3d8f00; font-weight: 600">Desarrollo a medida</span>
+                15 de diciembre de 2026
+              </p>
+              <h3 style="font-size: 24px; line-height: 1.2">
+                Cómo un taller de reparaciones dejó de perder equipos
+              </h3>
+            </a>
+            <a href="blog/blog-sistema-para-restaurantes-pedidos.html" class="post" style="
+                  text-decoration: none;
+                  color: #1b2645;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 18px;
+                ">
+              <div style="
+                    aspect-ratio: 16 / 10;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    background: #dce3f1;
+                  ">
+                <img src="assets/img/cover-sistema-para-restaurantes-pedidos.jpg" alt="" loading="lazy" style="
+                      width: 100%;
+                      height: 100%;
+                      object-fit: cover;
+                      display: block;
+                    " />
+              </div>
+              <p style="font-size: 14px; color: #4a5573">
+                <span style="color: #3d8f00; font-weight: 600">Desarrollo a medida</span>
+                15 de diciembre de 2026
+              </p>
+              <h3 style="font-size: 24px; line-height: 1.2">
+                Cuánto tiempo pierde tu restaurante en pedidos y cómo evitarlo
+              </h3>
+            </a>
+          </div>
+          <div class="snap-dots" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <a href="pages/casos-de-exito.html" class="btn btn-leaf" style="align-self: flex-start"><span class="ib-dot"
+            aria-hidden="true"></span><span class="ib-t">Ver todos los casos de éxito</span><span class="ib-h"
+            aria-hidden="true">Ver todos los casos de éxito
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg></span></a>
+      </div>
+    </section>
+
+    <!-- ============ BLOG ============ -->
+    <section id="contacto" style="background: #dce3f2; padding: 128px 0; overflow: hidden">
       <div class="wrap ag-grid">
         <div style="display: flex; flex-direction: column; gap: 28px">
-          <h2 class="disp ag-title">¿Conversamos?</h2>
-          <p style="font-size: 18px; line-height: 1.6; color: #3D4866; max-width: 540px">Como en todo lo que hacemos,
-            primero queremos entender. Una conversación nos basta para conocer tu operación y ver si somos el equipo
-            indicado. Sales con ideas claras, trabajemos juntos o no.</p>
-          <div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
-            <a href="contacto.html" class="btn btn-leaf"><span class="ib-dot" aria-hidden="true"></span><span
-                class="ib-t">Conversemos</span><span class="ib-h" aria-hidden="true">Conversemos <svg width="16"
-                  height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <h2 class="disp ag-title">Hablemos de tu operación</h2>
+          <p style="
+                font-size: 18px;
+                line-height: 1.6;
+                color: #3d4866;
+                max-width: 540px;
+              ">
+            En una reunión identificamos oportunidades de mejora en tu
+            operación. Te llevas recomendaciones concretas, trabajemos juntos
+            o no.
+          </p>
+          <div style="
+                display: flex;
+                flex-wrap: wrap;
+                gap: 12px;
+                padding-top: 8px;
+              ">
+            <a href="pages/contacto.html" class="btn btn-leaf"><span class="ib-dot" aria-hidden="true"></span><span
+                class="ib-t">Conversemos</span><span class="ib-h" aria-hidden="true">Conversemos
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                   <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
                     stroke-linejoin="round" />
                 </svg></span></a>
@@ -776,8 +1575,9 @@
               <rect x="236" y="276" width="156" height="58" rx="29" fill="#1B2645" />
               <circle cx="266" cy="305" r="12" stroke="#6CCB1F" stroke-width="2" />
               <path d="M266 298v7l5 4" stroke="#6CCB1F" stroke-width="2" stroke-linecap="round" />
-              <text x="288" y="311" fill="#fff" font-family="Onest, sans-serif" font-size="17"
-                font-weight="600">Hablemos</text>
+              <text x="288" y="311" fill="#fff" font-family="Onest, sans-serif" font-size="17" font-weight="600">
+                Hablemos
+              </text>
             </g>
             <path class="ag-spark" d="M372 168l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#6CCB1F" />
           </svg>
@@ -785,93 +1585,60 @@
       </div>
     </section>
 
-    <!-- ============ BLOG ============ -->
-    <section id="blog" style="background: #DCE3F2; padding: 128px 0">
-      <div class="wrap" style="display: flex; flex-direction: column; gap: 56px">
-        <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
-          <h2 class="big" style="font-size: 60px; line-height: 1.02">Desde el blog</h2>
-          <a href="blog.html" class="link" style="font-size: 16px">Ver todos los artículos</a>
-        </div>
-        <div class="three" style="gap: 32px">
-          <a href="blog-que-procesos-automatizar.html" class="post"
-            style="text-decoration: none; color: #1B2645; display: flex; flex-direction: column; gap: 18px">
-            <div style="aspect-ratio: 4 / 3; border-radius: 20px; overflow: hidden; background: #DCE3F1"><img
-                src="assets/img/blog/que-procesos-automatizar.jpg" alt="" loading="lazy"
-                style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
-            <p style="font-size: 14px; color: #4A5573"><span style="color: #3D8F00; font-weight: 600">Procesos</span> 15
-              de diciembre de 2026</p>
-            <h3 style="font-size: 24px; line-height: 1.2">Cómo saber qué procesos de tu empresa conviene automatizar
-            </h3>
-          </a>
-          <a href="blog-mejorar-procesos-sin-software.html" class="post"
-            style="text-decoration: none; color: #1B2645; display: flex; flex-direction: column; gap: 18px">
-            <div style="aspect-ratio: 4 / 3; border-radius: 20px; overflow: hidden; background: #DCE3F1"><img
-                src="assets/img/blog/mejorar-procesos-sin-software.jpg" alt="" loading="lazy"
-                style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
-            <p style="font-size: 14px; color: #4A5573"><span style="color: #3D8F00; font-weight: 600">Procesos</span> 15
-              de diciembre de 2026</p>
-            <h3 style="font-size: 24px; line-height: 1.2">No todo se arregla con software: cuándo basta con reordenar un
-              proceso</h3>
-          </a>
-          <a href="blog-control-de-inventario-con-ia-red-service.html" class="post"
-            style="text-decoration: none; color: #1B2645; display: flex; flex-direction: column; gap: 18px">
-            <div style="aspect-ratio: 4 / 3; border-radius: 20px; overflow: hidden; background: #DCE3F1"><img
-                src="assets/img/blog/control-de-inventario-con-ia-red-service.jpg" alt="" loading="lazy"
-                style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
-            <p style="font-size: 14px; color: #4A5573"><span style="color: #3D8F00; font-weight: 600">Inteligencia
-                artificial</span> 15 de diciembre de 2026</p>
-            <h3 style="font-size: 24px; line-height: 1.2">Cómo Red Service cuenta su stock de balones de gas con una
-              cámara e IA</h3>
-          </a>
-        </div>
-      </div>
-    </section>
-
     <!-- ============ FOOTER ============ -->
-    <footer class="dark" style="background: #1B2645; color: #fff; padding: 96px 0 40px">
-      <div class="wrap" style="display: flex; flex-direction: column; gap: 72px">
-        <div style="display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between; align-items: center">
+    <footer class="dark rx-ft" data-no-rv>
+      <div class="wrap">
+        <div class="rx-ft-top">
           <a href="index.html" aria-label="Rextri, ir al inicio"><img src="assets/img/logo/rextri-blanco.svg"
-              alt="Rextri" style="height: 44px; width: auto; display: block"></a>
-          <div class="ft-grid">
-            <p style="color: #AFBFE3">Contacto</p>
-            <p><a href="mailto:info@rextri.com" style="color: inherit; text-decoration: none">info@rextri.com</a></p>
-            <p>WhatsApp <a href="https://wa.me/51944314125" target="_blank" rel="noopener"
-                style="color: inherit; text-decoration: none">+51 944 314 125</a></p>
-            <div class="ft-social">
-              <p style="color: #AFBFE3">Síguenos</p>
-              <a href="https://www.facebook.com/rextrilab" target="_blank" rel="noopener" class="ft-ic"
-                aria-label="Facebook de Rextri"
-                style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid #46557E; color: #fff; text-decoration: none; font: 600 15px/1 Onest, sans-serif">f</a>
-              <a href="https://www.youtube.com/@Rextri-f4g" target="_blank" rel="noopener" class="ft-ic"
-                aria-label="YouTube de Rextri"
-                style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid #46557E; color: #fff; text-decoration: none; font: 600 15px/1 Onest, sans-serif"><svg
-                  width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                  aria-hidden="true">
-                  <rect x="2.5" y="5" width="19" height="14" rx="4" />
-                  <path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor" stroke="none" />
-                </svg></a>
-              <a href="https://www.linkedin.com/company/rextri" target="_blank" rel="noopener" class="ft-ic"
-                aria-label="LinkedIn de Rextri"
-                style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid #46557E; color: #fff; text-decoration: none; font: 600 15px/1 Onest, sans-serif">in</a>
-            </div>
-            <span></span>
-            <p style="grid-column: 2 / span 2">Horario: 9:00 a. m. a 6:00 p. m.</p>
+              alt="Rextri" style="height: 44px; width: auto; display: block" /></a>
+          <div class="rx-ft-social">
+            <a href="https://www.facebook.com/rextrilab" target="_blank" rel="noopener" class="ft-ic"
+              aria-label="Facebook de Rextri">f</a>
+            <a href="https://www.youtube.com/@Rextri-f4g" target="_blank" rel="noopener" class="ft-ic"
+              aria-label="YouTube de Rextri"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="2.5" y="5" width="19" height="14" rx="4" />
+                <path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor" stroke="none" />
+              </svg></a>
+            <a href="https://www.linkedin.com/company/rextri" target="_blank" rel="noopener" class="ft-ic"
+              aria-label="LinkedIn de Rextri">in</a>
           </div>
         </div>
-        <div
-          style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; border-top: 1px solid #34426B; padding-top: 32px; font-size: 14px; color: #AFBFE3">
-          <div style="display: flex; gap: 24px"><a href="#" style="color: #AFBFE3">Política de privacidad</a><a href="#"
-              style="color: #AFBFE3">Términos</a></div>
-          <p>Copyright © 2026, Rextri S.A.C.</p>
+        <div class="rx-ft-info">
+          <div>
+            <p class="rx-ft-lbl">Contacto</p>
+            <p><a href="mailto:info@rextri.com">info@rextri.com</a></p>
+          </div>
+          <div>
+            <p class="rx-ft-lbl">WhatsApp</p>
+            <p>
+              <a href="https://wa.me/51944314125" target="_blank" rel="noopener">+51 944 314 125</a><span
+                class="rx-sep"> / </span><a href="https://wa.me/51991691321" target="_blank" rel="noopener">+51 991 691
+                321</a><span class="rx-sep"> / </span><a href="https://wa.me/51966199716" target="_blank"
+                rel="noopener">+51 966 199 716</a>
+            </p>
+          </div>
+          <div>
+            <p class="rx-ft-lbl">Horario de atención</p>
+            <p>9:00 a. m. – 6:00 p. m.</p>
+          </div>
+        </div>
+        <div class="rx-ft-bottom" style="
+              display: flex;
+              flex-wrap: wrap;
+              gap: 24px;
+              justify-content: space-between;
+            ">
+          <p>© 2026 Rextri S.A.C. Todos los derechos reservados.</p>
+          <nav aria-label="Legal" style="display: flex; flex-wrap: wrap; gap: 24px">
+            <a href="pages/politica-de-privacidad.html" class="link">Política de privacidad</a>
+            <a href="pages/terminos.html" class="link">Términos de uso</a>
+          </nav>
         </div>
       </div>
     </footer>
-
   </div>
-  <script src="assets/js/main.js"></script>
-  <script src="assets/js/home.js"></script>
-  <script src="assets/js/testimonios.js"></script>
+  <script src="assets/js/pages/index-rx-cursor.js"></script>
   <a class="wa-fab" href="https://wa.me/51944314125" target="_blank" rel="noopener"
     aria-label="Escríbenos por WhatsApp"><span class="wa-tip" aria-hidden="true">Escríbenos por WhatsApp</span><svg
       width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
@@ -882,6 +1649,13 @@
         d="M12.2 10.6c.3 0 .6 0 .8.5l1 2.3c.1.3 0 .6-.2.8l-.8.9c.8 1.7 2.1 3 3.9 3.8l.9-.9c.2-.2.5-.3.8-.2l2.3 1c.4.2.5.5.5.8 0 1.3-1.1 2.4-2.6 2.4-4.2-.3-8.4-4.4-8.7-8.6 0-1.4 1-2.8 2.1-2.8z"
         fill="currentColor" />
     </svg></a>
+  <script src="assets/js/shared/testimonial-carousel.js"></script>
+  <script src="assets/js/pages/index-hero-sphere.js"></script>
+  <script src="assets/js/pages/index-nav.js"></script>
+  <script src="assets/js/pages/index-hero-desktop.js"></script>
+  <script src="assets/js/pages/index-proyectos-carousel.js"></script>
+  <script src="assets/js/pages/index-casos-carousel.js"></script>
+  <script src="assets/js/shared/whatsapp-mobile.js"></script>
 </body>
 
 </html>
