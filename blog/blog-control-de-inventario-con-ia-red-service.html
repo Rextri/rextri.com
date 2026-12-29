@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Control de inventario con IA: el caso de Red Service — Rextri</title>
+    <meta
+      name="description"
+      content="Red Service cuenta sus balones de gas con una cámara e IA: sabe en tiempo real cuántos hay llenos, vacíos o en mal estado, desde el celular."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&amp;family=Instrument+Serif:ital@1&amp;family=Onest:wght@400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/base.css" />
+    <link rel="stylesheet" href="../assets/css/utilities.css" />
+    <link rel="stylesheet" href="../assets/css/blog-post.css" />
+    <link rel="icon" href="../assets/img/favicon.ico" sizes="any" />
+  </head>
+  <body>
+    <div
+      class="rx"
+      id="rx-root"
+      style="width: 100%; background: #eef1f7; position: relative"
+    >
+      <!-- ============ MENU OVERLAY ============ -->
+      <div id="rx-menu" hidden>
+        <div
+          class="dark"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Menú"
+          style="
+            position: fixed;
+            inset: 0;
+            z-index: 50;
+            background: #1b2645;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+          "
+        >
+          <div
+            class="wrap"
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              padding-top: 28px;
+              padding-bottom: 28px;
+            "
+          >
+            <img
+              src="../assets/img/logo/rextri-blanco.svg"
+              alt="Rextri"
+              style="height: 30px; width: auto; display: block"
+            />
+            <button
+              data-menu
+              aria-label="Cerrar menú"
+              style="
+                width: 64px;
+                height: 44px;
+                border-radius: 999px;
+                border: 1px solid #afbfe3;
+                background: transparent;
+                color: #fff;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 18 18"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                aria-hidden="true"
+              >
+                <path d="M3 3l12 12M15 3L3 15" />
+              </svg>
+            </button>
+          </div>
+          <div
+            class="wrap"
+            style="
+              flex: 1;
+              display: flex;
+              flex-wrap: wrap;
+              gap: 56px;
+              align-items: flex-end;
+              padding-top: 40px;
+              padding-bottom: 64px;
+            "
+          >
+            <nav
+              aria-label="Principal"
+              style="
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+                flex: 1 1 520px;
+              "
+            >
+              <a
+                href="../index.html"
+                class="disp"
+                style="
+                  color: #fff;
+                  text-decoration: none;
+                  font-size: 72px;
+                  line-height: 1.05;
+                "
+                >Home</a
+              >
+              <a
+                href="../pages/nuestros-clientes.html"
+                class="disp"
+                style="
+                  color: #fff;
+                  text-decoration: none;
+                  font-size: 72px;
+                  line-height: 1.05;
+                "
+                >Nuestros clientes</a
+              >
+              <a
+                href="../pages/como-trabajamos.html"
+                class="disp"
+                style="
+                  color: #fff;
+                  text-decoration: none;
+                  font-size: 72px;
+                  line-height: 1.05;
+                "
+                >Cómo trabajamos</a
+              >
+              <a
+                href="../pages/casos-de-exito.html"
+                class="disp"
+                style="
+                  color: #fff;
+                  text-decoration: none;
+                  font-size: 72px;
+                  line-height: 1.05;
+                "
+                >Casos de éxito</a
+              >
+              <a
+                href="../pages/contacto.html"
+                class="disp"
+                style="
+                  color: #6ccb1f;
+                  text-decoration: none;
+                  font-size: 72px;
+                  line-height: 1.05;
+                "
+                >Contacto</a
+              >
+            </nav>
+            <div
+              class="rx-menu-info"
+              style="
+                flex: 0 1 320px;
+                display: flex;
+                flex-direction: column;
+                gap: 16px;
+                color: #afbfe3;
+                font-size: 16px;
+                line-height: 1.6;
+              "
+            >
+              <p>
+                <a
+                  href="mailto:info@rextri.com"
+                  style="color: inherit; text-decoration: none"
+                  >info@rextri.com</a
+                ><br /><a
+                  href="https://wa.me/51944314125"
+                  target="_blank"
+                  rel="noopener"
+                  style="color: inherit; text-decoration: none"
+                  >+51 944 314 125</a
+                ><br /><a
+                  href="https://wa.me/51991691321"
+                  target="_blank"
+                  rel="noopener"
+                  style="color: inherit; text-decoration: none"
+                  >+51 991 691 321</a
+                ><br /><a
+                  href="https://wa.me/51966199716"
+                  target="_blank"
+                  rel="noopener"
+                  style="color: inherit; text-decoration: none"
+                  >+51 966 199 716</a
+                >
+              </p>
+              <p>
+                <a
+                  href="https://www.facebook.com/rextrilab"
+                  target="_blank"
+                  rel="noopener"
+                  style="color: inherit; text-decoration: none"
+                  >Facebook</a
+                ><br /><a
+                  href="https://www.linkedin.com/company/rextri"
+                  target="_blank"
+                  rel="noopener"
+                  style="color: inherit; text-decoration: none"
+                  >LinkedIn</a
+                ><br /><a
+                  href="https://www.youtube.com/@Rextri-f4g"
+                  target="_blank"
+                  rel="noopener"
+                  style="color: inherit; text-decoration: none"
+                  >YouTube</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <header class="rx-nav">
+        <div
+          class="wrap"
+          style="
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 32px;
+            padding-top: 28px;
+            padding-bottom: 28px;
+          "
+        >
+          <a
+            href="../index.html"
+            aria-label="Rextri, inicio"
+            style="display: block"
+            ><svg
+              class="rx-logo"
+              role="img"
+              aria-hidden="true"
+              focusable="false"
+              style="height: 28px; width: auto; display: block; color: #000"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="15 55 1385 285"
+            >
+              <path
+                fill="currentColor"
+                d="M1369.4,63.6c10.6-3.1,23.3,3,26.3,13.9c5.1,13-5.5,29.4-19.6,29.1c-12.7,1-24-11.2-22.9-23.6 C1354.1,74.1,1360.8,66.1,1369.4,63.6L1369.4,63.6z"
+              />
+              <path
+                fill="currentColor"
+                d="M1393.4,144c0.2-6.8-5.5-13.8-12.6-13.8c-8.1,0.1-19.2-2.4-23.7,6.5c-2.5,4.5-2.6,9.8-2.7,14.8 c-0.1,52.1,0,104.3-0.1,156.4c0.2,6.6-1.1,13.8,2.9,19.7l-0.1,0.6c5.4,7.7,15.7,5.1,23.8,5.2c7.4,0.1,12.9-7.4,12.4-14.4 C1393.3,260.8,1393.4,202.4,1393.4,144L1393.4,144z"
+              />
+              <path
+                fill="currentColor"
+                d="M1103.7,300c-3.8-2.9-8.3-3.6-12.9-3.7c-2.4,0-11.3,0.3-15.5,0.2c-3.2,0-35.5,1.6-47.1-4.7 c-11.3-5.3-16.8-18.4-16.8-30.4c-0.1-16.7-0.1-80.3-0.1-95.4c28.2-0.3,56.3,0.1,84.4-0.3c5.3,0.3,10.2-3.9,12.1-8.7 c1-6.1,0.7-12.4,0.1-18.6c-1.4-6.3-7.8-10-13.9-9.9c-27.6-0.1-55.2,0-82.7,0.1c-0.3-16.7,0-53.8-0.4-55.5 c-3.8-14.3-35.5-15.1-38,8.5c-0.4,4.2-0.4,40.7-0.4,46.9c-3.9,0.3-18.8,0-22.3,0c-10.3,0-14,4.8-14.2,10.6 c-0.1,3.7,0.1,15.7,0.1,16.2c0,4.3,4,10.2,12.1,10.2c4.2,0,20.4,0.1,24.4,0.1c0.1,14.5-0.2,82.9,0.5,102.5 c0.9,23.6,14.8,46.5,36,57.4c8.7,5.2,18.4,7.4,28.3,8.2c5.2,0.4,55.4,0.3,60-0.5c4.9-0.7,9.1-3.3,10.2-9.2 c0.3-1.6,0.9-14.4,0.2-17.3C1107.3,304.3,1106.1,301.9,1103.7,300L1103.7,300z"
+              />
+              <path
+                fill="currentColor"
+                d="M301,287.4c-16.8-18.4-37.1-37.5-54.1-55.8c-0.9-0.9,0-3,1.3-3c25.4,0.5,56.7-10.6,71.2-39.8 c16.9-34.2,14.3-80-14.6-106.2c-15.5-14.3-36.7-22.3-57.8-22.4c-62.1,1.1-124.2,0.2-186.2,0.7c-5.1,0.2-10.2,2.6-12.9,7.1 c-3.7,4.8-2.7,11.1-2.9,16.8c-0.5,7.5,6.1,15.2,13.9,14.6c44,0.2,88.1-0.3,132.2,0.4c18.6-0.3,37.3-0.6,56,0.2 c17.1,0,32.7,11.7,39.8,26.8c9.3,21.2,0.3,48.6-20.4,59.3c-7.5,4.8-16.6,4.6-25.1,4.7c-11,0-22.2,0-33.2-0.1 c-48.5-0.3-97-0.2-145.4-0.2c-14.9,0-17.8,9.2-17.8,17.2c0,37.8-0.2,75.6,0.1,113.4c-0.1,5.6,3.7,11,9,12.7 c5.5,1.8,13.6,1.3,19.5,0.1c8.4-2.7,10.7-7.6,10.7-14.6c-0.1-29.7,0.4-59.3,0-89c35.7-1.1,71.4-0.3,107.1-0.5 c30.1,33.2,61.3,65.5,91.2,98.9c2.8,3.6,6.7,4.9,10.9,5.2c4.2,0.3,20.9,0.3,24.6-0.1c2.8-0.3,5.4-1,7.6-3 c3.7-3.8,4.4-10.5,1.2-14.8C318.8,305.9,310,296.5,301,287.4L301,287.4z"
+              />
+              <path
+                fill="currentColor"
+                d="M602.1,170.6c-10.1-20.1-30-34.2-51.7-39.3c-3.1-0.7-6.1-1.1-9.2-1.6c-9.6-1.5-84.9-0.9-92.9,0.3 c-3.1,0.4-6.2,1.1-9.3,1.9c-25.8,4.7-49,21.6-62.4,44.1c-14.6,22.4-16.6,50.5-13.5,76.5c2.3,21,12.9,40.4,27.4,55.4 c18.3,17.3,43.5,27.1,68.8,26.6c41,0.1,81.9,0,122.9,0c5.9-0.3,13-0.3,17.2-5.4c4.7-6.5,4.5-15.5,2.4-23c-1.7-6-6.7-9.5-13.9-9.5 c-34.8,0-123.8,1.1-133.3,0c-2.7-0.3-5.4-0.9-8.1-1.7c-19.7-5.1-37.1-20.4-41.9-40.5c64.1-1.2,128.2-0.4,192.3-0.8 c6.5-0.1,11.2-5.6,13.6-11.1l0.1-2.7C611.4,216.6,613.5,191.7,602.1,170.6L602.1,170.6z M404,215.9c0.2-10.8,6.1-20.6,12.9-28.6 c11.7-12.8,28.6-21.2,46.1-21.3c5,0,57.8-0.1,63.4-0.1c17-0.1,34.7,9.2,41.9,25.1c3.7,7.7,4.1,16.4,4.4,24.8 C516.4,215.6,460.2,215.7,404,215.9L404,215.9z"
+              />
+              <path
+                fill="currentColor"
+                d="M1308.9,132.3c-6.6-5.2-15.4-3.3-23.1-3.7c-8.5,0.1-45.7-0.1-55.8,0.6c-40,2.5-75.7,35.1-81.8,74.8 c-0.1,0.9-0.5,4.3-0.5,4.7c-0.4,6.8-0.4,58.3-0.5,62c0.3,16.8-0.4,33.6,0.3,50.4c0.2,3.6,0.6,7.3,3.1,9.9 c1.2,1.3,3.5,2.4,5.6,2.8c0.4,0.1,15.8,0,17.5,0c5.8,0,12.6-4.3,12.6-16.3c-0.2-30.4-0.1-60.9-0.1-91.4c-0.1-8.9,0.5-18,4.3-26.1 c7.5-18.8,26.4-31.7,46.2-33.8c0.5,0,1-0.1,1.5-0.1c9.5-0.2,50.7-0.1,61.9-0.4c6.4-0.2,13.1-5.3,13-12.2 C1313,146.4,1315,137.6,1308.9,132.3L1308.9,132.3z"
+              />
+              <path
+                class="rx-x"
+                fill="currentColor"
+                d="M788.5,215.5c-0.8-0.7-76.2-79.2-77.6-80.4c-2.7-2.2-6-4.3-9.4-4.3c-9.5,0-29.6,0.1-36.9,0.1 c-9.9,0-12.9,10.7-7.4,16.3c27.3,27.4,55.7,56,82.9,83.5c0.6,0.6,0.6,3,0,3.6c-13.8,14.3-69.1,67.5-81.9,80.8 c-6,5.1-4.1,16.7,4.2,18c7.8,0.7,35.4,0.5,37.4,0.5c3.5,0,6.9-0.3,9.4-3.1c27.7-28.7,53.9-55.3,81.9-83.8 c5.2-5.4,5.5-9.1,5.5-14.5C796.4,226.9,797.3,223.5,788.5,215.5L788.5,215.5z"
+              />
+              <path
+                class="rx-x"
+                fill="currentColor"
+                d="M885.7,130.9c9.9,0,12.9,10.7,7.4,16.3c-23,23.1-48.6,49.9-71.9,73.5c-1.2,1.2-3.2,1.2-4.4,0.1l-28.8-27.2 c-1-0.9-1-2.5-0.1-3.4c21.7-22.6,52.2-54.3,53.1-55c2.7-2.2,6-4.3,9.4-4.3L885.7,130.9L885.7,130.9z"
+              />
+              <path
+                class="rx-x"
+                fill="currentColor"
+                d="M891.9,315.2c6,5.1,4.1,16.7-4.2,18c-7.8,0.7-33.4,0.5-35.3,0.5c-3.6,0-7.1-0.2-9.7-3.1 c-17.9-18.6-35.5-36.7-53.1-54.6c-1.2-1.2-1.2-3.2,0-4.5l26.8-28.2c1.1-1.2,3-1.2,4.2-0.1C841.8,264.2,881.2,304.2,891.9,315.2 L891.9,315.2z"
+              /></svg
+          ></a>
+          <div style="display: flex; align-items: center; gap: 40px">
+            <nav class="navlinks" aria-label="Secciones" style="gap: 36px">
+              <a
+                href="../pages/nuestros-clientes.html"
+                style="color: #1b2645; text-decoration: none; font-size: 16px"
+                >Nuestros clientes</a
+              >
+              <a
+                href="../pages/como-trabajamos.html"
+                style="color: #1b2645; text-decoration: none; font-size: 16px"
+                >Cómo trabajamos</a
+              >
+              <a
+                href="../pages/casos-de-exito.html"
+                aria-current="page"
+                class="navcur"
+                style="color: #1b2645; text-decoration: none; font-size: 16px"
+                >Casos de éxito</a
+              >
+              <a
+                href="../pages/contacto.html"
+                style="color: #1b2645; text-decoration: none; font-size: 16px"
+                >Contacto</a
+              >
+            </nav>
+            <button
+              class="menu-btn"
+              data-menu
+              aria-label="Abrir menú"
+              aria-expanded="false"
+              style="
+                width: 72px;
+                height: 44px;
+                border-radius: 999px;
+                border: none;
+                background: #fff;
+                color: #1b2645;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <svg
+                width="24"
+                height="10"
+                viewBox="0 0 24 10"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                aria-hidden="true"
+              >
+                <path d="M1 1h22M1 9h22" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </header>
+      <main>
+        <article>
+          <section style="padding: 88px 0 48px">
+            <div
+              class="wrap"
+              style="display: flex; flex-direction: column; gap: 24px"
+            >
+              <nav aria-label="Ruta" style="font-size: 14px; color: #4a5573">
+                <a href="../index.html" style="color: #4a5573">Home</a> /
+                <a href="../pages/casos-de-exito.html" style="color: #4a5573"
+                  >Casos de éxito</a
+                >
+                / <span aria-current="page">Inteligencia artificial</span>
+              </nav>
+              <p style="font-size: 14px; color: #4a5573">
+                <span style="color: #3d8f00; font-weight: 600"
+                  >Inteligencia artificial</span
+                >
+                15 de diciembre de 2026, 4 min de lectura
+              </p>
+              <h1
+                class="page-title post-title"
+                style="font-size: 60px; line-height: 1.05; max-width: 980px"
+              >
+                Cómo Red Service cuenta su stock de balones de gas con una
+                cámara e IA
+              </h1>
+              <p
+                style="
+                  font-size: 20px;
+                  line-height: 1.6;
+                  color: #3d4866;
+                  max-width: 740px;
+                "
+              >
+                Una cámara y un sistema con inteligencia artificial cuentan y
+                clasifican cada balón del almacén, todo el día, y el resultado
+                se ve desde el celular.
+              </p>
+              <img
+                src="../assets/img/cover-control-de-inventario-con-ia-red-service.jpg"
+                alt=""
+                style="
+                  width: 100%;
+                  border-radius: 28px;
+                  display: block;
+                  background: #dce3f1;
+                "
+              />
+            </div>
+          </section>
+          <section style="padding: 0 0 96px">
+            <div class="wrap">
+              <div class="post-body">
+                <nav class="cs-toc" aria-label="Secciones del caso">
+                  <a href="#contexto"><span>01</span>Contexto</a
+                  ><a href="#problema"><span>02</span>Problema</a
+                  ><a href="#analisis"><span>03</span>Análisis</a
+                  ><a href="#solucion"><span>04</span>Solución</a
+                  ><a href="#resultados"><span>05</span>Resultados</a
+                  ><a href="#conclusiones"><span>06</span>Conclusiones</a>
+                </nav>
+                <section
+                  class="cs-sec"
+                  id="contexto"
+                  aria-labelledby="contexto-t"
+                >
+                  <p class="cs-num">01</p>
+                  <h2 id="contexto-t">Contexto</h2>
+                  <p>
+                    En un almacén de gas, cada balón cuenta. Uno que sale sin
+                    registrarse es una pérdida directa. Al cierre de cada turno,
+                    una persona debía recorrer el almacén contando balones de 5,
+                    10, 15 y 45 kilos, separando llenos de vacíos, para luego
+                    comparar con lo que decía el registro.
+                  </p>
+                  <p>
+                    Así trabajaba Red Service. Hoy una cámara y un sistema con
+                    inteligencia artificial realizan ese conteo de forma
+                    automática, todo el día, y el resultado se ve desde el
+                    celular. A continuación, explicamos cómo lo logró y qué
+                    puede aprender tu negocio de este
+                    <strong>control de inventario con IA</strong>.
+                  </p>
+                </section>
+                <section
+                  class="cs-sec"
+                  id="problema"
+                  aria-labelledby="problema-t"
+                >
+                  <p class="cs-num">02</p>
+                  <h2 id="problema-t">Problema</h2>
+                  <p>
+                    El conteo manual tenía tres consecuencias que se repetían
+                    cada semana:
+                  </p>
+                  <ul>
+                    <li>
+                      <strong>Productos que se perdían sin explicación.</strong>
+                      Balones que salían del almacén sin quedar registrados, y
+                      nadie sabía en qué momento.
+                    </li>
+                    <li>
+                      <strong>Conteos extensos al cierre de cada turno.</strong>
+                      Contar y clasificar todo a mano tomaba tiempo que el
+                      equipo podía dedicar a atender.
+                    </li>
+                    <li>
+                      <strong>Descuadres constantes de stock.</strong> Lo que
+                      decía el registro casi nunca coincidía con lo que había en
+                      el almacén.
+                    </li>
+                  </ul>
+                </section>
+                <section
+                  class="cs-sec"
+                  id="analisis"
+                  aria-labelledby="analisis-t"
+                >
+                  <p class="cs-num">03</p>
+                  <h2 id="analisis-t">Análisis</h2>
+                  <p>
+                    El proceso no estaba mal pensado: el problema era que
+                    dependía de que una persona contara bien, a la hora
+                    correcta, todos los días.
+                  </p>
+                  <p>
+                    Primero entendimos cómo se movían los balones dentro del
+                    almacén: dónde se guarda cada presentación y por dónde
+                    entran y salen.
+                  </p>
+                </section>
+                <section
+                  class="cs-sec"
+                  id="solucion"
+                  aria-labelledby="solucion-t"
+                >
+                  <p class="cs-num">04</p>
+                  <h2 id="solucion-t">Solución</h2>
+                  <h3>Conteo automático con cámara</h3>
+                  <p>Con eso diseñamos el sistema.</p>
+                  <ul>
+                    <li>
+                      <strong>Una cámara monitorea el almacén.</strong> El
+                      espacio se divide en zonas, una por cada presentación: 5
+                      kg, 10 kg normal, 10 kg premium, 15 kg y 45 kg, llenos y
+                      vacíos, y una zona para los balones en mal estado.
+                    </li>
+                    <li>
+                      <strong>La IA cuenta y clasifica.</strong> Reconoce cada
+                      balón y lleva la cuenta por tipo, peso y estado, sin que
+                      nadie tenga que contar.
+                    </li>
+                    <li>
+                      <strong>Registra cada movimiento.</strong> Cuando un balón
+                      entra o sale, queda anotado con la hora y la presentación.
+                    </li>
+                    <li>
+                      <strong>Todo se ve en un panel desde el celular.</strong>
+                      El total de balones, cuántos hay llenos, vacíos y en mal
+                      estado, y el último movimiento, en tiempo real.
+                    </li>
+                  </ul>
+                </section>
+                <section
+                  class="cs-sec"
+                  id="resultados"
+                  aria-labelledby="resultados-t"
+                >
+                  <p class="cs-num">05</p>
+                  <h2 id="resultados-t">Resultados</h2>
+                  <ul>
+                    <li>
+                      El conteo al cierre de turno ya no depende de una persona:
+                      el sistema lo tiene listo en todo momento.
+                    </li>
+                    <li>
+                      Cada salida queda registrada, así que un balón que falta
+                      se puede rastrear al movimiento exacto.
+                    </li>
+                    <li>
+                      El propietario consulta su stock desde el celular, en
+                      cualquier momento y lugar.
+                    </li>
+                  </ul>
+                </section>
+                <section
+                  class="cs-sec"
+                  id="conclusiones"
+                  aria-labelledby="conclusiones-t"
+                >
+                  <p class="cs-num">06</p>
+                  <h2 id="conclusiones-t">Conclusiones</h2>
+                  <h3>Qué puede aprender tu negocio</h3>
+                  <p>
+                    No hace falta tener un almacén de gas para aprovechar esta
+                    idea. Si tu negocio cuenta productos a mano, pierde
+                    mercadería sin explicación o descubre los descuadres a fin
+                    de mes, el control de inventario con IA puede ser una
+                    opción. Si no lo es, el diagnóstico identificará la
+                    alternativa adecuada.
+                  </p>
+                  <p>
+                    <strong
+                      ><a
+                        href="https://wa.me/51944314125"
+                        target="_blank"
+                        rel="noopener"
+                        >Escríbenos por WhatsApp</a
+                      ></strong
+                    >
+                    y cuéntanos cómo controlas hoy tu stock.
+                  </p>
+                </section>
+              </div>
+            </div>
+          </section>
+        </article>
+        <section style="background: #dce3f2; padding: 96px 0">
+          <div
+            class="wrap"
+            style="display: flex; flex-direction: column; gap: 48px"
+          >
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-end;
+                gap: 24px;
+                flex-wrap: wrap;
+              "
+            >
+              <h2 class="big" style="font-size: 48px; line-height: 1.05">
+                Sigue leyendo
+              </h2>
+              <a
+                href="../pages/casos-de-exito.html"
+                class="link"
+                style="font-size: 16px"
+                >Ver todos los artículos</a
+              >
+            </div>
+            <div class="three" style="gap: 32px">
+              <a
+                href="blog-que-procesos-automatizar.html"
+                class="post"
+                style="
+                  text-decoration: none;
+                  color: #1b2645;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 18px;
+                "
+              >
+                <div
+                  style="
+                    aspect-ratio: 16 / 10;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    background: #dce3f1;
+                  "
+                >
+                  <img
+                    src="../assets/img/cover-que-procesos-automatizar.jpg"
+                    alt=""
+                    loading="lazy"
+                    style="
+                      width: 100%;
+                      height: 100%;
+                      object-fit: cover;
+                      display: block;
+                    "
+                  />
+                </div>
+                <p style="font-size: 14px; color: #4a5573">
+                  <span style="color: #3d8f00; font-weight: 600">Procesos</span>
+                  15 de diciembre de 2026
+                </p>
+                <h3 style="font-size: 24px; line-height: 1.2">
+                  Cómo saber qué procesos de tu empresa conviene automatizar
+                </h3>
+              </a>
+              <a
+                href="blog-mejorar-procesos-sin-software.html"
+                class="post"
+                style="
+                  text-decoration: none;
+                  color: #1b2645;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 18px;
+                "
+              >
+                <div
+                  style="
+                    aspect-ratio: 16 / 10;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    background: #dce3f1;
+                  "
+                >
+                  <img
+                    src="../assets/img/cover-mejorar-procesos-sin-software.jpg"
+                    alt=""
+                    loading="lazy"
+                    style="
+                      width: 100%;
+                      height: 100%;
+                      object-fit: cover;
+                      display: block;
+                    "
+                  />
+                </div>
+                <p style="font-size: 14px; color: #4a5573">
+                  <span style="color: #3d8f00; font-weight: 600">Procesos</span>
+                  15 de diciembre de 2026
+                </p>
+                <h3 style="font-size: 24px; line-height: 1.2">
+                  No todo se arregla con software: cuándo basta con reordenar un
+                  proceso
+                </h3>
+              </a>
+              <a
+                href="blog-software-para-talleres-de-reparacion.html"
+                class="post"
+                style="
+                  text-decoration: none;
+                  color: #1b2645;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 18px;
+                "
+              >
+                <div
+                  style="
+                    aspect-ratio: 16 / 10;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    background: #dce3f1;
+                  "
+                >
+                  <img
+                    src="../assets/img/cover-software-para-talleres-de-reparacion.jpg"
+                    alt=""
+                    loading="lazy"
+                    style="
+                      width: 100%;
+                      height: 100%;
+                      object-fit: cover;
+                      display: block;
+                    "
+                  />
+                </div>
+                <p style="font-size: 14px; color: #4a5573">
+                  <span style="color: #3d8f00; font-weight: 600"
+                    >Desarrollo a medida</span
+                  >
+                  15 de diciembre de 2026
+                </p>
+                <h3 style="font-size: 24px; line-height: 1.2">
+                  Cómo un taller de reparaciones dejó de perder equipos
+                </h3>
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+      <!-- ============ FOOTER ============ -->
+      <footer class="dark rx-ft" data-no-rv>
+        <div class="wrap">
+          <div class="rx-ft-top">
+            <a href="../index.html" aria-label="Rextri, ir al inicio"
+              ><img
+                src="../assets/img/logo/rextri-blanco.svg"
+                alt="Rextri"
+                style="height: 44px; width: auto; display: block"
+            /></a>
+            <div class="rx-ft-social">
+              <a
+                href="https://www.facebook.com/rextrilab"
+                target="_blank"
+                rel="noopener"
+                class="ft-ic"
+                aria-label="Facebook de Rextri"
+                >f</a
+              >
+              <a
+                href="https://www.youtube.com/@Rextri-f4g"
+                target="_blank"
+                rel="noopener"
+                class="ft-ic"
+                aria-label="YouTube de Rextri"
+                ><svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <rect x="2.5" y="5" width="19" height="14" rx="4" />
+                  <path
+                    d="M10 9.2v5.6l4.8-2.8z"
+                    fill="currentColor"
+                    stroke="none"
+                  /></svg
+              ></a>
+              <a
+                href="https://www.linkedin.com/company/rextri"
+                target="_blank"
+                rel="noopener"
+                class="ft-ic"
+                aria-label="LinkedIn de Rextri"
+                >in</a
+              >
+            </div>
+          </div>
+          <div class="rx-ft-info">
+            <div>
+              <p class="rx-ft-lbl">Contacto</p>
+              <p><a href="mailto:info@rextri.com">info@rextri.com</a></p>
+            </div>
+            <div>
+              <p class="rx-ft-lbl">WhatsApp</p>
+              <p>
+                <a
+                  href="https://wa.me/51944314125"
+                  target="_blank"
+                  rel="noopener"
+                  >+51 944 314 125</a
+                ><span class="rx-sep"> / </span
+                ><a
+                  href="https://wa.me/51991691321"
+                  target="_blank"
+                  rel="noopener"
+                  >+51 991 691 321</a
+                ><span class="rx-sep"> / </span
+                ><a
+                  href="https://wa.me/51966199716"
+                  target="_blank"
+                  rel="noopener"
+                  >+51 966 199 716</a
+                >
+              </p>
+            </div>
+            <div>
+              <p class="rx-ft-lbl">Horario de atención</p>
+              <p>9:00 a. m. – 6:00 p. m.</p>
+            </div>
+          </div>
+          <div
+            class="rx-ft-bottom"
+            style="
+              display: flex;
+              flex-wrap: wrap;
+              gap: 24px;
+              justify-content: space-between;
+            "
+          >
+            <p>© 2026 Rextri S.A.C. Todos los derechos reservados.</p>
+            <nav
+              aria-label="Legal"
+              style="display: flex; flex-wrap: wrap; gap: 24px"
+            >
+              <a href="../pages/politica-de-privacidad.html" class="link"
+                >Política de privacidad</a
+              >
+              <a href="../pages/terminos.html" class="link">Términos de uso</a>
+            </nav>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="../assets/js/shared/rx-cursor.js"></script>
+    <a
+      class="wa-fab"
+      href="https://wa.me/51944314125"
+      target="_blank"
+      rel="noopener"
+      aria-label="Escríbenos por WhatsApp"
+      ><span class="wa-tip" aria-hidden="true">Escríbenos por WhatsApp</span
+      ><svg
+        width="30"
+        height="30"
+        viewBox="0 0 32 32"
+        fill="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M16 4.5C9.6 4.5 4.5 9.4 4.5 15.6c0 2.2.6 4.2 1.7 5.9L4.8 27l5.7-1.5c1.6.9 3.5 1.4 5.5 1.4 6.4 0 11.5-4.9 11.5-11.2S22.4 4.5 16 4.5z"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M12.2 10.6c.3 0 .6 0 .8.5l1 2.3c.1.3 0 .6-.2.8l-.8.9c.8 1.7 2.1 3 3.9 3.8l.9-.9c.2-.2.5-.3.8-.2l2.3 1c.4.2.5.5.5.8 0 1.3-1.1 2.4-2.6 2.4-4.2-.3-8.4-4.4-8.7-8.6 0-1.4 1-2.8 2.1-2.8z"
+          fill="currentColor"
+        /></svg
+    ></a>
+    <script src="../assets/js/shared/nav-hide-on-scroll.js"></script>
+    <script src="../assets/js/shared/whatsapp-mobile.js"></script>
+  </body>
+</html>
