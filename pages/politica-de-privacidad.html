@@ -60,20 +60,30 @@
     <link rel="stylesheet" href="../assets/css/utilities.css" />
     <link rel="stylesheet" href="../assets/css/blog-post.css" />
     <link rel="icon" href="../assets/img/favicon.ico" sizes="any" />
-    <!-- Google Analytics (GA4): PENDIENTE DE ACTIVAR.
-       1. Reemplazar G-XXXXXXXXXX por el ID de medición.
-       2. Dejar los dos <script> fuera del comentario.
-       3. Actualizar "Cookies y servicios externos" en politica-de-privacidad.html.
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
-  </script>
-  --></head>
+    <!-- Google Tag Manager: carga Google Analytics (GA4) -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s);
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-MJF2TXBT");
+    </script>
+  </head>
 
   <body>
+    <!-- Google Tag Manager (sin JavaScript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-MJF2TXBT"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
     <div
       class="rx"
       id="rx-root"
@@ -415,7 +425,7 @@
               </nav>
               <p style="font-size: 14px; color: #4a5573">
                 <span style="color: #3d8f00; font-weight: 600">Legal</span>
-                Última actualización: 28 de diciembre de 2026
+                Última actualización: 29 de diciembre de 2026
               </p>
               <h1 class="page-title" style="font-size: 72px; line-height: 1">
                 Política de privacidad
@@ -558,11 +568,18 @@
                   <p class="cs-num">07</p>
                   <h2 id="cookies-t">Cookies y servicios externos</h2>
                   <p>
-                    Hoy esta web no usa cookies de analítica ni de publicidad.
-                    Las tipografías se cargan desde Google Fonts, así que Google
-                    recibe datos técnicos como tu dirección IP. Si más adelante
-                    sumamos herramientas de medición, lo explicaremos aquí antes
-                    de activarlas.
+                    Usamos <strong>Google Analytics</strong>, que cargamos con
+                    Google Tag Manager, para saber qué páginas se visitan y cómo
+                    se usa la web. Google guarda cookies en tu navegador y
+                    recibe datos como las páginas que ves, tu tipo de
+                    dispositivo y tu ubicación aproximada. Puede procesarlos en
+                    Estados Unidos.
+                  </p>
+                  <p>
+                    Puedes borrar o bloquear las cookies desde tu navegador y la
+                    web seguirá funcionando. Las tipografías se cargan desde
+                    Google Fonts, así que Google también recibe datos técnicos
+                    como tu dirección IP.
                   </p>
                 </section>
                 <section

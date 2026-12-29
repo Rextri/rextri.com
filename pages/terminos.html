@@ -54,20 +54,30 @@
     <link rel="stylesheet" href="../assets/css/utilities.css" />
     <link rel="stylesheet" href="../assets/css/blog-post.css" />
     <link rel="icon" href="../assets/img/favicon.ico" sizes="any" />
-    <!-- Google Analytics (GA4): PENDIENTE DE ACTIVAR.
-       1. Reemplazar G-XXXXXXXXXX por el ID de medición.
-       2. Dejar los dos <script> fuera del comentario.
-       3. Actualizar "Cookies y servicios externos" en politica-de-privacidad.html.
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
-  </script>
-  --></head>
+    <!-- Google Tag Manager: carga Google Analytics (GA4) -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s);
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-MJF2TXBT");
+    </script>
+  </head>
 
   <body>
+    <!-- Google Tag Manager (sin JavaScript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-MJF2TXBT"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
     <div
       class="rx"
       id="rx-root"
